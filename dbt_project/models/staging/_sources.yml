@@ -1,0 +1,24 @@
+version: 2
+
+sources:
+  - name: raw_ncrb
+    description: "Raw staged NCRB 2020 District-wise Crimes against SCs tables"
+    tables:
+      - name: raw_ncrb_sc_district_2020
+        description: "One row per State/UT + police district / unit for calendar year 2020"
+        columns:
+          - name: year
+            tests: [not_null]
+          - name: state_ut
+            tests: [not_null]
+          - name: district_name
+            tests: [not_null]
+          - name: col51_total_sc_crimes
+            tests: [not_null]
+      - name: raw_ncrb_sc_state_reported_2020
+        description: "State/UT 'Total Districts' footer rows reported in the NCRB 2020 workbook"
+        columns:
+          - name: state_ut
+            tests: [not_null]
+          - name: reported_col51_total_sc_crimes
+            tests: [not_null]

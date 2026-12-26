@@ -1,0 +1,12 @@
+justicelabs_postgres:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: localhost
+      port: 5432
+      user: postgres
+      password: "{{ env_var('POSTGRES_PASSWORD', 'changeme') }}"
+      dbname: justicelabs
+      schema: ncrb
+      threads: 4

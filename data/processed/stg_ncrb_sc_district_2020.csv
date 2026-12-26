@@ -1,0 +1,900 @@
+year,state_ut,state_slug,sl_no,district_name,district_slug,is_pseudo_district,unit_type,col3_poa_rw_ipc,col4_murder,col31_rape,col43_poa_only,col49_total_poa,col50_pcr_act,col51_total_sc_crimes,source_mode
+2020,Andhra Pradesh,andhra_pradesh,1,Anantapur,anantapur,0,standard_district,167,2,12,5,172,0,172,xlsx
+2020,Andhra Pradesh,andhra_pradesh,2,Chittoor,chittoor,0,standard_district,95,2,1,3,98,0,98,xlsx
+2020,Andhra Pradesh,andhra_pradesh,3,Cuddapah,cuddapah,0,standard_district,45,0,0,5,50,2,52,xlsx
+2020,Andhra Pradesh,andhra_pradesh,4,East Godavari,east_godavari,0,standard_district,154,3,11,7,161,0,161,xlsx
+2020,Andhra Pradesh,andhra_pradesh,5,Guntakal Railway,guntakal_railway,1,railway_police,0,0,0,0,0,0,0,xlsx
+2020,Andhra Pradesh,andhra_pradesh,6,Guntur,guntur,0,standard_district,130,3,11,3,133,0,133,xlsx
+2020,Andhra Pradesh,andhra_pradesh,7,Guntur Urban,guntur_urban,0,urban_rural_or_commissionerate,40,1,3,0,40,0,40,xlsx
+2020,Andhra Pradesh,andhra_pradesh,8,Krishna,krishna,0,standard_district,87,4,7,4,91,0,91,xlsx
+2020,Andhra Pradesh,andhra_pradesh,9,Kurnool,kurnool,0,standard_district,297,3,6,38,335,0,335,xlsx
+2020,Andhra Pradesh,andhra_pradesh,10,Nellore,nellore,0,standard_district,108,3,6,9,117,0,117,xlsx
+2020,Andhra Pradesh,andhra_pradesh,11,Prakasham,prakasham,0,standard_district,164,0,10,7,171,0,171,xlsx
+2020,Andhra Pradesh,andhra_pradesh,12,Rajahmundry,rajahmundry,0,standard_district,79,0,9,2,81,0,81,xlsx
+2020,Andhra Pradesh,andhra_pradesh,13,Srikakulam,srikakulam,0,standard_district,66,1,3,8,74,0,74,xlsx
+2020,Andhra Pradesh,andhra_pradesh,14,Tirupathi Urban,tirupathi_urban,0,urban_rural_or_commissionerate,38,1,1,0,38,0,38,xlsx
+2020,Andhra Pradesh,andhra_pradesh,15,Vijayawada City,vijayawada_city,0,urban_rural_or_commissionerate,42,1,8,2,44,0,44,xlsx
+2020,Andhra Pradesh,andhra_pradesh,16,Vijayawada Railway,vijayawada_railway,1,railway_police,0,0,0,0,0,0,0,xlsx
+2020,Andhra Pradesh,andhra_pradesh,17,Visakha Rural,visakha_rural,0,urban_rural_or_commissionerate,51,2,4,6,57,0,57,xlsx
+2020,Andhra Pradesh,andhra_pradesh,18,Visakhapatnam,visakhapatnam,0,standard_district,60,0,5,24,84,0,84,xlsx
+2020,Andhra Pradesh,andhra_pradesh,19,Vizianagaram,vizianagaram,0,standard_district,31,1,3,50,81,0,81,xlsx
+2020,Andhra Pradesh,andhra_pradesh,20,West Godavari,west_godavari,0,standard_district,115,3,10,6,121,0,121,xlsx
+2020,Arunachal Pradesh,arunachal_pradesh,1,Anjaw,anjaw,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Arunachal Pradesh,arunachal_pradesh,2,Changlang,changlang,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Arunachal Pradesh,arunachal_pradesh,3,Crime Branch,crime_branch,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Arunachal Pradesh,arunachal_pradesh,4,Dibang Valley,dibang_valley,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Arunachal Pradesh,arunachal_pradesh,5,Kameng East,kameng_east,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Arunachal Pradesh,arunachal_pradesh,6,Kameng West,kameng_west,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Arunachal Pradesh,arunachal_pradesh,7,Kurung Kumey,kurung_kumey,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Arunachal Pradesh,arunachal_pradesh,8,Lohit,lohit,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Arunachal Pradesh,arunachal_pradesh,9,Longding,longding,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Arunachal Pradesh,arunachal_pradesh,10,Lower Dibang Valley,lower_dibang_valley,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Arunachal Pradesh,arunachal_pradesh,11,Papum Pare City,papum_pare_city,0,urban_rural_or_commissionerate,0,0,0,0,0,0,0,xlsx
+2020,Arunachal Pradesh,arunachal_pradesh,12,Papum Pare Rural,papum_pare_rural,0,urban_rural_or_commissionerate,0,0,0,0,0,0,0,xlsx
+2020,Arunachal Pradesh,arunachal_pradesh,13,Siang East,siang_east,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Arunachal Pradesh,arunachal_pradesh,14,Siang Upper,siang_upper,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Arunachal Pradesh,arunachal_pradesh,15,Siang West,siang_west,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Arunachal Pradesh,arunachal_pradesh,16,Subansiri Lower,subansiri_lower,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Arunachal Pradesh,arunachal_pradesh,17,Subansiri Upper,subansiri_upper,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Arunachal Pradesh,arunachal_pradesh,18,Tawang,tawang,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Arunachal Pradesh,arunachal_pradesh,19,Tirap,tirap,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Arunachal Pradesh,arunachal_pradesh,20,Namsai,namsai,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Arunachal Pradesh,arunachal_pradesh,21,Siang,siang,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Arunachal Pradesh,arunachal_pradesh,22,Kamle,kamle,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Arunachal Pradesh,arunachal_pradesh,23,Kra Dadi,kra_dadi,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Arunachal Pradesh,arunachal_pradesh,24,Lower Siang,lower_siang,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Arunachal Pradesh,arunachal_pradesh,25,Leparada,leparada,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Arunachal Pradesh,arunachal_pradesh,26,Shiyomi,shiyomi,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Arunachal Pradesh,arunachal_pradesh,27,Pakkessang,pakkessang,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Assam,assam,1,BIEO,bieo,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Assam,assam,2,Barpeta,barpeta,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Assam,assam,3,Baksa,baksa,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Assam,assam,4,Bongaigaon,bongaigaon,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Assam,assam,5,CID,cid,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Assam,assam,6,Cachar,cachar,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Assam,assam,7,Chirang,chirang,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Assam,assam,8,Darrang,darrang,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Assam,assam,9,Dhemaji,dhemaji,0,standard_district,0,0,0,1,1,0,1,xlsx
+2020,Assam,assam,10,Dhubri,dhubri,0,standard_district,3,0,0,0,3,0,3,xlsx
+2020,Assam,assam,11,Dibrugarh,dibrugarh,0,standard_district,3,0,0,0,3,0,3,xlsx
+2020,Assam,assam,12,GRP,grp,1,railway_police,0,0,0,0,0,0,0,xlsx
+2020,Assam,assam,13,Goalpara,goalpara,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Assam,assam,14,Golaghat,golaghat,0,standard_district,1,0,0,0,1,0,1,xlsx
+2020,Assam,assam,15,Guwahati City,guwahati_city,0,urban_rural_or_commissionerate,3,0,1,2,5,0,5,xlsx
+2020,Assam,assam,16,Hailakandi,hailakandi,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Assam,assam,17,Hamren,hamren,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Assam,assam,18,Jorhat,jorhat,0,standard_district,0,0,0,1,1,0,1,xlsx
+2020,Assam,assam,19,Kamrup,kamrup,0,standard_district,1,0,0,0,1,0,1,xlsx
+2020,Assam,assam,20,Karbi Anglong,karbi_anglong,0,standard_district,1,0,0,0,1,0,1,xlsx
+2020,Assam,assam,21,Karimganj,karimganj,0,standard_district,1,0,0,2,3,0,3,xlsx
+2020,Assam,assam,22,Kokrajhar,kokrajhar,0,standard_district,3,0,0,2,5,0,5,xlsx
+2020,Assam,assam,23,Lakhimpur,lakhimpur,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Assam,assam,24,Morigaon,morigaon,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Assam,assam,25,Dima Hasao,dima_hasao,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Assam,assam,26,Nagaon,nagaon,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Assam,assam,27,Nalbari,nalbari,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Assam,assam,28,RPO,rpo,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Assam,assam,29,SOU,sou,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Assam,assam,30,STF,stf,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Assam,assam,31,Sibsagar,sibsagar,0,standard_district,0,0,0,1,1,0,1,xlsx
+2020,Assam,assam,32,Sonitpur,sonitpur,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Assam,assam,33,Tinsukia,tinsukia,0,standard_district,0,0,0,1,1,0,1,xlsx
+2020,Assam,assam,34,Udalguri,udalguri,0,standard_district,1,0,0,0,1,0,1,xlsx
+2020,Assam,assam,35,Sadia,sadia,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Assam,assam,36,Majuli,majuli,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Assam,assam,37,Biswanath,biswanath,0,standard_district,0,0,0,1,1,0,1,xlsx
+2020,Assam,assam,38,Hojai,hojai,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Assam,assam,39,South Salmara,south_salmara,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Assam,assam,40,Charaideo,charaideo,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Bihar,bihar,1,Araria,araria,0,standard_district,142,0,0,0,142,0,142,xlsx
+2020,Bihar,bihar,2,Arwal,arwal,0,standard_district,59,2,0,0,59,0,59,xlsx
+2020,Bihar,bihar,3,Aurangabad,aurangabad,0,standard_district,218,0,0,0,218,0,218,xlsx
+2020,Bihar,bihar,4,Bagaha,bagaha,0,standard_district,94,4,1,0,94,0,94,xlsx
+2020,Bihar,bihar,5,Banka,banka,0,standard_district,114,2,1,0,114,0,114,xlsx
+2020,Bihar,bihar,6,Begusarai,begusarai,0,standard_district,180,17,4,0,180,0,180,xlsx
+2020,Bihar,bihar,7,Bettiah,bettiah,0,standard_district,206,0,3,0,206,0,206,xlsx
+2020,Bihar,bihar,8,Bhabhua,bhabhua,0,standard_district,145,0,0,0,145,0,145,xlsx
+2020,Bihar,bihar,9,Bhagalpur,bhagalpur,0,standard_district,134,1,0,0,134,0,134,xlsx
+2020,Bihar,bihar,10,Bhojpur,bhojpur,0,standard_district,290,6,5,0,290,0,290,xlsx
+2020,Bihar,bihar,11,Buxar,buxar,0,standard_district,150,0,0,0,150,0,150,xlsx
+2020,Bihar,bihar,12,Darbhanga,darbhanga,0,standard_district,217,1,1,0,217,0,217,xlsx
+2020,Bihar,bihar,13,Gaya,gaya,0,standard_district,491,3,0,0,491,0,491,xlsx
+2020,Bihar,bihar,14,Gopalganj,gopalganj,0,standard_district,188,3,0,0,188,0,188,xlsx
+2020,Bihar,bihar,15,Jamalpur Railway,jamalpur_railway,1,railway_police,0,0,0,0,0,0,0,xlsx
+2020,Bihar,bihar,16,Jamui,jamui,0,standard_district,165,2,2,0,165,0,165,xlsx
+2020,Bihar,bihar,17,Jehanabad,jehanabad,0,standard_district,75,0,0,0,75,0,75,xlsx
+2020,Bihar,bihar,18,Katihar,katihar,0,standard_district,96,1,1,0,96,0,96,xlsx
+2020,Bihar,bihar,19,Katihar Railway,katihar_railway,1,railway_police,0,0,0,0,0,0,0,xlsx
+2020,Bihar,bihar,20,Khagaria,khagaria,0,standard_district,100,1,2,1,101,0,101,xlsx
+2020,Bihar,bihar,21,Kishanganj,kishanganj,0,standard_district,27,0,0,0,27,0,27,xlsx
+2020,Bihar,bihar,22,Lakhisarai,lakhisarai,0,standard_district,70,0,0,0,70,0,70,xlsx
+2020,Bihar,bihar,23,Madhepura,madhepura,0,standard_district,107,0,0,0,107,0,107,xlsx
+2020,Bihar,bihar,24,Madhubani,madhubani,0,standard_district,181,0,1,0,181,0,181,xlsx
+2020,Bihar,bihar,25,Motihari,motihari,0,standard_district,331,12,0,0,331,0,331,xlsx
+2020,Bihar,bihar,26,Munger,munger,0,standard_district,98,7,0,0,98,0,98,xlsx
+2020,Bihar,bihar,27,Muzaffarpur,muzaffarpur,0,standard_district,309,0,0,0,309,0,309,xlsx
+2020,Bihar,bihar,28,Muzaffarpur Railway,muzaffarpur_railway,1,railway_police,0,0,0,0,0,0,0,xlsx
+2020,Bihar,bihar,29,Nalanda,nalanda,0,standard_district,326,8,0,0,326,0,326,xlsx
+2020,Bihar,bihar,30,Naugachia,naugachia,0,standard_district,46,0,0,0,46,0,46,xlsx
+2020,Bihar,bihar,31,Nawadah,nawadah,0,standard_district,256,2,0,0,256,0,256,xlsx
+2020,Bihar,bihar,32,Patna,patna,0,standard_district,408,3,0,0,408,0,408,xlsx
+2020,Bihar,bihar,33,Patna Railway,patna_railway,1,railway_police,0,0,0,0,0,0,0,xlsx
+2020,Bihar,bihar,34,Purnea,purnea,0,standard_district,157,4,0,0,157,0,157,xlsx
+2020,Bihar,bihar,35,Rohtas,rohtas,0,standard_district,274,1,1,0,274,0,274,xlsx
+2020,Bihar,bihar,36,Saharsa,saharsa,0,standard_district,104,1,1,0,104,0,104,xlsx
+2020,Bihar,bihar,37,Samastipur,samastipur,0,standard_district,257,12,5,0,257,0,257,xlsx
+2020,Bihar,bihar,38,Saran,saran,0,standard_district,418,2,0,0,418,0,418,xlsx
+2020,Bihar,bihar,39,Sheikhpura,sheikhpura,0,standard_district,111,0,0,0,111,0,111,xlsx
+2020,Bihar,bihar,40,Sheohar,sheohar,0,standard_district,43,0,0,0,43,0,43,xlsx
+2020,Bihar,bihar,41,Sitamarhi,sitamarhi,0,standard_district,176,2,0,0,176,0,176,xlsx
+2020,Bihar,bihar,42,Siwan,siwan,0,standard_district,220,0,0,0,220,0,220,xlsx
+2020,Bihar,bihar,43,Supaul,supaul,0,standard_district,140,1,1,0,140,0,140,xlsx
+2020,Bihar,bihar,44,Vaishali,vaishali,0,standard_district,244,3,1,0,244,0,244,xlsx
+2020,Bihar,bihar,45,Economic Offences Unit,economic_offences_unit,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Bihar,bihar,46,Anti Terrorist Squad,anti_terrorist_squad,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Chhattisgarh,chhattisgarh,1,Balod,balod,0,standard_district,12,0,3,0,12,0,12,xlsx
+2020,Chhattisgarh,chhattisgarh,2,Balodbazar,balodbazar,0,standard_district,23,1,9,0,23,0,23,xlsx
+2020,Chhattisgarh,chhattisgarh,3,Balrampur,balrampur,0,standard_district,4,0,2,0,4,0,4,xlsx
+2020,Chhattisgarh,chhattisgarh,4,Bemetra,bemetra,0,standard_district,7,0,4,0,7,0,7,xlsx
+2020,Chhattisgarh,chhattisgarh,5,Bilaspur,bilaspur,0,standard_district,13,0,3,0,13,0,13,xlsx
+2020,Chhattisgarh,chhattisgarh,6,Bizapur,bizapur,0,standard_district,1,0,1,0,1,0,1,xlsx
+2020,Chhattisgarh,chhattisgarh,7,Dantewara,dantewara,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Chhattisgarh,chhattisgarh,8,Dhamtari,dhamtari,0,standard_district,22,0,5,0,22,0,22,xlsx
+2020,Chhattisgarh,chhattisgarh,9,Durg,durg,0,standard_district,11,1,4,0,11,0,11,xlsx
+2020,Chhattisgarh,chhattisgarh,10,Gariyaband,gariyaband,0,standard_district,6,0,3,0,6,0,6,xlsx
+2020,Chhattisgarh,chhattisgarh,11,GRP Raipur,grp_raipur,1,railway_police,0,0,0,0,0,0,0,xlsx
+2020,Chhattisgarh,chhattisgarh,12,Jagdalpur,jagdalpur,0,standard_district,2,0,0,0,2,0,2,xlsx
+2020,Chhattisgarh,chhattisgarh,13,Janjgir,janjgir,0,standard_district,52,1,19,0,52,0,52,xlsx
+2020,Chhattisgarh,chhattisgarh,14,Jashpur,jashpur,0,standard_district,5,0,1,0,5,0,5,xlsx
+2020,Chhattisgarh,chhattisgarh,15,Kabirdham,kabirdham,0,standard_district,7,0,2,0,7,0,7,xlsx
+2020,Chhattisgarh,chhattisgarh,16,Kanker,kanker,0,standard_district,2,0,0,0,2,0,2,xlsx
+2020,Chhattisgarh,chhattisgarh,17,Kondagaon,kondagaon,0,standard_district,2,0,2,0,2,0,2,xlsx
+2020,Chhattisgarh,chhattisgarh,18,Korba,korba,0,standard_district,27,0,6,0,27,0,27,xlsx
+2020,Chhattisgarh,chhattisgarh,19,Koriya,koriya,0,standard_district,14,2,3,0,14,0,14,xlsx
+2020,Chhattisgarh,chhattisgarh,20,Mahasamund,mahasamund,0,standard_district,24,0,12,0,24,0,24,xlsx
+2020,Chhattisgarh,chhattisgarh,21,Mungali,mungali,0,standard_district,12,0,7,0,12,0,12,xlsx
+2020,Chhattisgarh,chhattisgarh,22,Narayanpur,narayanpur,0,standard_district,2,0,0,0,2,0,2,xlsx
+2020,Chhattisgarh,chhattisgarh,23,Raigarh,raigarh,0,standard_district,25,2,12,0,25,0,25,xlsx
+2020,Chhattisgarh,chhattisgarh,24,Raipur,raipur,0,standard_district,33,0,13,0,33,0,33,xlsx
+2020,Chhattisgarh,chhattisgarh,25,Rajnandgaon,rajnandgaon,0,standard_district,2,0,0,0,2,0,2,xlsx
+2020,Chhattisgarh,chhattisgarh,26,Sarguja,sarguja,0,standard_district,2,0,1,0,2,0,2,xlsx
+2020,Chhattisgarh,chhattisgarh,27,Sukma,sukma,0,standard_district,1,0,0,0,1,0,1,xlsx
+2020,Chhattisgarh,chhattisgarh,28,Surajpur,surajpur,0,standard_district,5,1,1,0,5,0,5,xlsx
+2020,Chhattisgarh,chhattisgarh,29,Gaurela-Pendra-Marwari,gaurela_pendra_marwari,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Goa,goa,1,North Goa,north_goa,0,standard_district,0,0,0,2,2,0,2,xlsx
+2020,Goa,goa,2,South Goa,south_goa,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Goa,goa,3,CID,cid,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Gujarat,gujarat,1,Ahmedabad City,ahmedabad_city,0,urban_rural_or_commissionerate,128,4,18,8,136,0,136,xlsx
+2020,Gujarat,gujarat,2,Ahmedabad Rural,ahmedabad_rural,0,urban_rural_or_commissionerate,40,1,2,1,41,0,41,xlsx
+2020,Gujarat,gujarat,3,Amreli,amreli,0,standard_district,86,0,3,0,86,0,86,xlsx
+2020,Gujarat,gujarat,4,Anand,anand,0,standard_district,30,0,2,0,30,0,30,xlsx
+2020,Gujarat,gujarat,5,Arvalli,arvalli,0,standard_district,13,0,0,0,13,0,13,xlsx
+2020,Gujarat,gujarat,6,Banaskantha,banaskantha,0,standard_district,89,3,8,0,89,0,89,xlsx
+2020,Gujarat,gujarat,7,Bharuch,bharuch,0,standard_district,22,1,3,0,22,0,22,xlsx
+2020,Gujarat,gujarat,8,Bhavnagar,bhavnagar,0,standard_district,53,0,4,19,72,0,72,xlsx
+2020,Gujarat,gujarat,9,Botad,botad,0,standard_district,33,0,2,8,41,0,41,xlsx
+2020,Gujarat,gujarat,10,Chhotaudepur,chhotaudepur,0,standard_district,3,0,3,0,3,0,3,xlsx
+2020,Gujarat,gujarat,11,CID Crime,cid_crime,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Gujarat,gujarat,12,Dahod,dahod,0,standard_district,9,0,0,0,9,0,9,xlsx
+2020,Gujarat,gujarat,13,Dang,dang,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Gujarat,gujarat,14,Devbhumi Dwarka,devbhumi_dwarka,0,standard_district,13,0,1,0,13,0,13,xlsx
+2020,Gujarat,gujarat,15,Gandhinagar,gandhinagar,0,standard_district,24,0,1,1,25,0,25,xlsx
+2020,Gujarat,gujarat,16,Gir Somnath,gir_somnath,0,standard_district,30,1,5,0,30,0,30,xlsx
+2020,Gujarat,gujarat,17,Jamnagar,jamnagar,0,standard_district,22,0,5,3,25,0,25,xlsx
+2020,Gujarat,gujarat,18,Junagadh,junagadh,0,standard_district,66,1,2,4,70,0,70,xlsx
+2020,Gujarat,gujarat,19,Kachchh East(G),kachchh_east_g,0,standard_district,77,1,3,1,78,0,78,xlsx
+2020,Gujarat,gujarat,20,Kachchh West(B),kachchh_west_b,0,standard_district,44,0,3,0,44,0,44,xlsx
+2020,Gujarat,gujarat,21,Kheda,kheda,0,standard_district,50,0,1,0,50,0,50,xlsx
+2020,Gujarat,gujarat,22,Mahisagar,mahisagar,0,standard_district,2,0,1,3,5,0,5,xlsx
+2020,Gujarat,gujarat,23,Mehsana,mehsana,0,standard_district,38,2,3,0,38,0,38,xlsx
+2020,Gujarat,gujarat,24,Morbi,morbi,0,standard_district,23,1,3,0,23,0,23,xlsx
+2020,Gujarat,gujarat,25,Narmada,narmada,0,standard_district,1,0,0,0,1,0,1,xlsx
+2020,Gujarat,gujarat,26,Navsari,navsari,0,standard_district,4,0,0,0,4,0,4,xlsx
+2020,Gujarat,gujarat,27,Panchmahal,panchmahal,0,standard_district,26,0,3,0,26,0,26,xlsx
+2020,Gujarat,gujarat,28,Patan,patan,0,standard_district,47,0,7,0,47,0,47,xlsx
+2020,Gujarat,gujarat,29,Porbandar,porbandar,0,standard_district,30,1,1,0,30,0,30,xlsx
+2020,Gujarat,gujarat,30,Rajkot City,rajkot_city,0,urban_rural_or_commissionerate,37,3,3,0,37,0,37,xlsx
+2020,Gujarat,gujarat,31,Rajkot Rural,rajkot_rural,0,urban_rural_or_commissionerate,53,1,14,9,62,0,62,xlsx
+2020,Gujarat,gujarat,32,Sabarkantha,sabarkantha,0,standard_district,20,0,1,0,20,0,20,xlsx
+2020,Gujarat,gujarat,33,Surat City,surat_city,0,urban_rural_or_commissionerate,20,5,6,0,20,0,20,xlsx
+2020,Gujarat,gujarat,34,Surat Rural,surat_rural,0,urban_rural_or_commissionerate,11,1,1,0,11,0,11,xlsx
+2020,Gujarat,gujarat,35,Surendranagar,surendranagar,0,standard_district,51,1,1,10,61,0,61,xlsx
+2020,Gujarat,gujarat,36,Tapi,tapi,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Gujarat,gujarat,37,Vadodara City,vadodara_city,0,urban_rural_or_commissionerate,42,0,3,0,42,0,42,xlsx
+2020,Gujarat,gujarat,38,Vadodara Rural,vadodara_rural,0,urban_rural_or_commissionerate,19,0,3,0,19,0,19,xlsx
+2020,Gujarat,gujarat,39,Valsad,valsad,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Gujarat,gujarat,40,W.Rly Ahmedabad,w_rly_ahmedabad,1,railway_police,2,0,0,1,3,0,3,xlsx
+2020,Gujarat,gujarat,41,W.Rly Vadodara,w_rly_vadodara,1,railway_police,0,0,0,0,0,0,0,xlsx
+2020,Gujarat,gujarat,42,Cyber Ahmedabad Range,cyber_ahmedabad_range,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Gujarat,gujarat,43,Cyber Bhavnagar Range,cyber_bhavnagar_range,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Gujarat,gujarat,44,Cyber Border Range,cyber_border_range,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Gujarat,gujarat,45,Cyber Gandhinagar Range,cyber_gandhinagar_range,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Gujarat,gujarat,46,Cyber Junagadh Range,cyber_junagadh_range,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Gujarat,gujarat,47,Cyber Panchmahal Range,cyber_panchmahal_range,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Gujarat,gujarat,48,Cyber Rajkot Range,cyber_rajkot_range,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Gujarat,gujarat,49,Cyber Surat Range,cyber_surat_range,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Gujarat,gujarat,50,Cyber Vadodara Range,cyber_vadodara_range,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Haryana,haryana,1,Ambala,ambala,0,standard_district,13,0,4,1,14,0,14,xlsx
+2020,Haryana,haryana,2,Bhiwani,bhiwani,0,standard_district,89,3,13,8,97,0,97,xlsx
+2020,Haryana,haryana,3,Faridabad,faridabad,0,standard_district,58,4,13,3,61,0,61,xlsx
+2020,Haryana,haryana,4,Fatehabad,fatehabad,0,standard_district,44,3,7,4,48,0,48,xlsx
+2020,Haryana,haryana,5,GRP,grp,1,railway_police,1,0,0,0,1,0,1,xlsx
+2020,Haryana,haryana,6,Gurugram,gurugram,0,standard_district,49,2,10,1,50,0,50,xlsx
+2020,Haryana,haryana,7,Hissar,hissar,0,standard_district,141,8,14,10,151,0,151,xlsx
+2020,Haryana,haryana,8,Jhajjar,jhajjar,0,standard_district,37,1,9,3,40,0,40,xlsx
+2020,Haryana,haryana,9,Jind,jind,0,standard_district,49,5,11,4,53,0,53,xlsx
+2020,Haryana,haryana,10,Kaithal,kaithal,0,standard_district,38,4,1,1,39,0,39,xlsx
+2020,Haryana,haryana,11,Karnal,karnal,0,standard_district,45,1,9,2,47,0,47,xlsx
+2020,Haryana,haryana,12,Kurukshetra,kurukshetra,0,standard_district,76,2,15,26,102,0,102,xlsx
+2020,Haryana,haryana,13,Mahendergarh,mahendergarh,0,standard_district,54,1,8,1,55,0,55,xlsx
+2020,Haryana,haryana,14,Nuh,nuh,0,standard_district,32,1,3,0,32,0,32,xlsx
+2020,Haryana,haryana,15,Palwal,palwal,0,standard_district,47,4,8,0,47,0,47,xlsx
+2020,Haryana,haryana,16,Panchkula,panchkula,0,standard_district,6,0,0,2,8,0,8,xlsx
+2020,Haryana,haryana,17,Panipat,panipat,0,standard_district,39,2,6,2,41,0,41,xlsx
+2020,Haryana,haryana,18,Rewari,rewari,0,standard_district,45,4,8,0,45,0,45,xlsx
+2020,Haryana,haryana,19,Rohtak,rohtak,0,standard_district,64,5,11,1,65,0,65,xlsx
+2020,Haryana,haryana,20,Sirsa,sirsa,0,standard_district,44,0,17,4,48,0,48,xlsx
+2020,Haryana,haryana,21,Sonipat,sonipat,0,standard_district,32,1,8,0,32,0,32,xlsx
+2020,Haryana,haryana,22,Yamunanagar,yamunanagar,0,standard_district,57,2,16,3,60,0,60,xlsx
+2020,Haryana,haryana,23,Irrigation & Power,irrigation_power,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Haryana,haryana,24,Charkhi Dadri,charkhi_dadri,0,standard_district,17,1,1,0,17,0,17,xlsx
+2020,Haryana,haryana,25,Hansi,hansi,0,standard_district,55,3,3,2,57,0,57,xlsx
+2020,Himachal Pradesh,himachal_pradesh,1,Baddi,baddi,0,standard_district,2,0,0,3,5,0,5,xlsx
+2020,Himachal Pradesh,himachal_pradesh,2,Bilaspur,bilaspur,0,standard_district,14,0,3,4,18,0,18,xlsx
+2020,Himachal Pradesh,himachal_pradesh,3,Chamba,chamba,0,standard_district,0,0,0,4,4,0,4,xlsx
+2020,Himachal Pradesh,himachal_pradesh,4,CID,cid,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Himachal Pradesh,himachal_pradesh,5,GRP,grp,1,railway_police,0,0,0,0,0,0,0,xlsx
+2020,Himachal Pradesh,himachal_pradesh,6,Hamirpur,hamirpur,0,standard_district,0,0,0,15,15,0,15,xlsx
+2020,Himachal Pradesh,himachal_pradesh,7,Kangra,kangra,0,standard_district,3,0,2,37,40,1,41,xlsx
+2020,Himachal Pradesh,himachal_pradesh,8,Kinnaur,kinnaur,0,standard_district,0,0,0,0,0,3,3,xlsx
+2020,Himachal Pradesh,himachal_pradesh,9,Kullu,kullu,0,standard_district,3,0,3,14,17,0,17,xlsx
+2020,Himachal Pradesh,himachal_pradesh,10,Lahaul & Spiti,lahaul_spiti,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Himachal Pradesh,himachal_pradesh,11,Mandi,mandi,0,standard_district,6,1,2,73,79,0,79,xlsx
+2020,Himachal Pradesh,himachal_pradesh,12,Shimla,shimla,0,standard_district,0,0,0,29,29,0,29,xlsx
+2020,Himachal Pradesh,himachal_pradesh,13,Sirmaur,sirmaur,0,standard_district,0,0,0,9,9,0,9,xlsx
+2020,Himachal Pradesh,himachal_pradesh,14,Solan,solan,0,standard_district,7,0,0,1,8,0,8,xlsx
+2020,Himachal Pradesh,himachal_pradesh,15,Una,una,0,standard_district,5,0,4,18,23,0,23,xlsx
+2020,Himachal Pradesh,himachal_pradesh,16,Cyber,cyber,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Jharkhand,jharkhand,1,Bokaro,bokaro,0,standard_district,17,0,17,0,17,0,17,xlsx
+2020,Jharkhand,jharkhand,2,Chaibasa,chaibasa,0,standard_district,0,0,0,6,6,0,6,xlsx
+2020,Jharkhand,jharkhand,3,Chatra,chatra,0,standard_district,0,0,0,19,19,0,19,xlsx
+2020,Jharkhand,jharkhand,4,Deoghar,deoghar,0,standard_district,0,0,0,84,84,0,84,xlsx
+2020,Jharkhand,jharkhand,5,Dhanbad,dhanbad,0,standard_district,75,0,5,1,76,0,76,xlsx
+2020,Jharkhand,jharkhand,6,Dhanbad Railway,dhanbad_railway,1,railway_police,1,0,0,0,1,0,1,xlsx
+2020,Jharkhand,jharkhand,7,Dumka,dumka,0,standard_district,0,0,0,14,14,0,14,xlsx
+2020,Jharkhand,jharkhand,8,Garhwa,garhwa,0,standard_district,0,0,0,43,43,0,43,xlsx
+2020,Jharkhand,jharkhand,9,Giridih,giridih,0,standard_district,47,1,0,22,69,0,69,xlsx
+2020,Jharkhand,jharkhand,10,Godda,godda,0,standard_district,40,0,0,0,40,0,40,xlsx
+2020,Jharkhand,jharkhand,11,Gumla,gumla,0,standard_district,1,0,1,0,1,0,1,xlsx
+2020,Jharkhand,jharkhand,12,Hazaribagh,hazaribagh,0,standard_district,74,0,0,0,74,0,74,xlsx
+2020,Jharkhand,jharkhand,13,Jamshedpur,jamshedpur,0,standard_district,9,0,0,0,9,0,9,xlsx
+2020,Jharkhand,jharkhand,14,Jamshedpur Railway,jamshedpur_railway,1,railway_police,0,0,0,0,0,0,0,xlsx
+2020,Jharkhand,jharkhand,15,Jamtara,jamtara,0,standard_district,8,0,0,0,8,0,8,xlsx
+2020,Jharkhand,jharkhand,16,Khunti,khunti,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Jharkhand,jharkhand,17,Koderma,koderma,0,standard_district,0,0,0,36,36,0,36,xlsx
+2020,Jharkhand,jharkhand,18,Latehar,latehar,0,standard_district,6,0,1,0,6,0,6,xlsx
+2020,Jharkhand,jharkhand,19,Lohardagga,lohardagga,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Jharkhand,jharkhand,20,Pakur,pakur,0,standard_district,0,0,0,4,4,0,4,xlsx
+2020,Jharkhand,jharkhand,21,Palamu,palamu,0,standard_district,35,0,3,26,61,0,61,xlsx
+2020,Jharkhand,jharkhand,22,Ramgarh,ramgarh,0,standard_district,16,0,0,3,19,0,19,xlsx
+2020,Jharkhand,jharkhand,23,Ranchi,ranchi,0,standard_district,0,0,0,38,38,0,38,xlsx
+2020,Jharkhand,jharkhand,24,Sahebganj,sahebganj,0,standard_district,36,0,3,0,36,0,36,xlsx
+2020,Jharkhand,jharkhand,25,Saraikela,saraikela,0,standard_district,0,0,0,3,3,0,3,xlsx
+2020,Jharkhand,jharkhand,26,Simdega,simdega,0,standard_district,2,0,1,0,2,0,2,xlsx
+2020,Karnataka,karnataka,1,Bagalkot,bagalkot,0,standard_district,28,1,2,7,35,0,35,xlsx
+2020,Karnataka,karnataka,2,Bengaluru City,bengaluru_city,0,urban_rural_or_commissionerate,119,8,17,14,133,0,133,xlsx
+2020,Karnataka,karnataka,3,Bengaluru District,bengaluru_district,0,standard_district,68,8,3,0,68,0,68,xlsx
+2020,Karnataka,karnataka,4,Belagavi District,belagavi_district,0,standard_district,47,4,4,17,64,0,64,xlsx
+2020,Karnataka,karnataka,5,Ballari,ballari,0,standard_district,17,0,7,16,33,3,36,xlsx
+2020,Karnataka,karnataka,6,Bidar,bidar,0,standard_district,18,1,2,0,18,0,18,xlsx
+2020,Karnataka,karnataka,7,Vijayapura,vijayapura,0,standard_district,72,6,4,0,72,0,72,xlsx
+2020,Karnataka,karnataka,8,Chikkaballapura,chikkaballapura,0,standard_district,50,1,6,0,50,0,50,xlsx
+2020,Karnataka,karnataka,9,Chamarajnagar,chamarajnagar,0,standard_district,16,0,2,0,16,0,16,xlsx
+2020,Karnataka,karnataka,10,Chikkamagaluru,chikkamagaluru,0,standard_district,56,0,4,0,56,0,56,xlsx
+2020,Karnataka,karnataka,11,Chitradurga,chitradurga,0,standard_district,23,1,5,0,23,0,23,xlsx
+2020,Karnataka,karnataka,12,Dakshina Kannada,dakshina_kannada,0,standard_district,22,0,5,2,24,0,24,xlsx
+2020,Karnataka,karnataka,13,Davanagere,davanagere,0,standard_district,27,0,2,0,27,0,27,xlsx
+2020,Karnataka,karnataka,14,Dharwad,dharwad,0,standard_district,17,0,2,0,17,0,17,xlsx
+2020,Karnataka,karnataka,15,Gadag,gadag,0,standard_district,13,0,0,0,13,0,13,xlsx
+2020,Karnataka,karnataka,16,Kalaburgi,kalaburgi,0,standard_district,40,0,4,9,49,0,49,xlsx
+2020,Karnataka,karnataka,17,Hassan,hassan,0,standard_district,94,0,4,1,95,0,95,xlsx
+2020,Karnataka,karnataka,18,Haveri,haveri,0,standard_district,31,0,7,2,33,0,33,xlsx
+2020,Karnataka,karnataka,19,Hubballi Dharwad City,hubballi_dharwad_city,0,urban_rural_or_commissionerate,2,0,2,21,23,0,23,xlsx
+2020,Karnataka,karnataka,20,K.G.F.,k_g_f,0,standard_district,9,0,2,0,9,0,9,xlsx
+2020,Karnataka,karnataka,21,Kodagu,kodagu,0,standard_district,17,0,1,0,17,0,17,xlsx
+2020,Karnataka,karnataka,22,Kolar,kolar,0,standard_district,40,0,1,0,40,0,40,xlsx
+2020,Karnataka,karnataka,23,Koppal,koppal,0,standard_district,16,0,0,6,22,0,22,xlsx
+2020,Karnataka,karnataka,24,Mandya,mandya,0,standard_district,71,2,3,1,72,0,72,xlsx
+2020,Karnataka,karnataka,25,Mangaluru City,mangaluru_city,0,urban_rural_or_commissionerate,13,0,4,1,14,0,14,xlsx
+2020,Karnataka,karnataka,26,Mysuru City,mysuru_city,0,urban_rural_or_commissionerate,23,0,7,0,23,0,23,xlsx
+2020,Karnataka,karnataka,27,Mysuru District,mysuru_district,0,standard_district,27,0,1,0,27,0,27,xlsx
+2020,Karnataka,karnataka,28,Raichur,raichur,0,standard_district,45,1,3,1,46,1,47,xlsx
+2020,Karnataka,karnataka,29,K.Railways,k_railways,1,railway_police,0,0,0,0,0,0,0,xlsx
+2020,Karnataka,karnataka,30,Ramanagara,ramanagara,0,standard_district,29,1,2,0,29,0,29,xlsx
+2020,Karnataka,karnataka,31,Shimoga,shimoga,0,standard_district,70,2,10,0,70,0,70,xlsx
+2020,Karnataka,karnataka,32,Tumakuru,tumakuru,0,standard_district,75,4,6,0,75,0,75,xlsx
+2020,Karnataka,karnataka,33,Udupi,udupi,0,standard_district,0,0,0,33,33,0,33,xlsx
+2020,Karnataka,karnataka,34,Uttara Kannada,uttara_kannada,0,standard_district,12,0,0,0,12,0,12,xlsx
+2020,Karnataka,karnataka,35,Yadgiri,yadgiri,0,standard_district,30,2,2,0,30,0,30,xlsx
+2020,Karnataka,karnataka,36,Belagavi City,belagavi_city,0,urban_rural_or_commissionerate,11,1,0,0,11,0,11,xlsx
+2020,Karnataka,karnataka,37,Kalaburgi City,kalaburgi_city,0,urban_rural_or_commissionerate,15,1,0,0,15,0,15,xlsx
+2020,Kerala,kerala,1,Alapuzha,alapuzha,0,standard_district,67,0,14,11,78,0,78,xlsx
+2020,Kerala,kerala,2,Ernakulam Commr.,ernakulam_commr,0,urban_rural_or_commissionerate,17,0,5,2,19,0,19,xlsx
+2020,Kerala,kerala,3,Ernakulam Rural,ernakulam_rural,0,urban_rural_or_commissionerate,61,1,10,2,63,0,63,xlsx
+2020,Kerala,kerala,4,Idukki,idukki,0,standard_district,31,2,4,5,36,0,36,xlsx
+2020,Kerala,kerala,5,Kannur,kannur,0,standard_district,21,0,3,0,21,0,21,xlsx
+2020,Kerala,kerala,6,Kasargod,kasargod,0,standard_district,19,0,5,3,22,0,22,xlsx
+2020,Kerala,kerala,7,Kollam Commr.,kollam_commr,0,urban_rural_or_commissionerate,23,1,6,18,41,0,41,xlsx
+2020,Kerala,kerala,8,Kollam Rural,kollam_rural,0,urban_rural_or_commissionerate,53,0,10,0,53,0,53,xlsx
+2020,Kerala,kerala,9,Kottayam,kottayam,0,standard_district,10,0,1,1,11,0,11,xlsx
+2020,Kerala,kerala,10,Kozhikode Commr.,kozhikode_commr,0,urban_rural_or_commissionerate,17,0,2,3,20,0,20,xlsx
+2020,Kerala,kerala,11,Kozhikode Rural,kozhikode_rural,0,urban_rural_or_commissionerate,43,1,7,1,44,0,44,xlsx
+2020,Kerala,kerala,12,Malappuram,malappuram,0,standard_district,100,0,10,3,103,0,103,xlsx
+2020,Kerala,kerala,13,Palakkad,palakkad,0,standard_district,81,0,23,0,81,0,81,xlsx
+2020,Kerala,kerala,14,Pathanamthitta,pathanamthitta,0,standard_district,29,0,11,1,30,0,30,xlsx
+2020,Kerala,kerala,15,Railways,railways,1,railway_police,0,0,0,0,0,0,0,xlsx
+2020,Kerala,kerala,16,Thrissur Commr.,thrissur_commr,0,urban_rural_or_commissionerate,53,1,8,2,55,0,55,xlsx
+2020,Kerala,kerala,17,Thrissur Rural,thrissur_rural,0,urban_rural_or_commissionerate,62,0,9,2,64,0,64,xlsx
+2020,Kerala,kerala,18,Trivandrum Commr.,trivandrum_commr,0,urban_rural_or_commissionerate,14,0,4,3,17,0,17,xlsx
+2020,Kerala,kerala,19,Trivandrum Rural,trivandrum_rural,0,urban_rural_or_commissionerate,57,0,3,13,70,0,70,xlsx
+2020,Kerala,kerala,20,Wayanadu,wayanadu,0,standard_district,18,0,5,0,18,0,18,xlsx
+2020,Kerala,kerala,21,Crime Branch,crime_branch,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Madhya Pradesh,madhya_pradesh,1,Agar,agar,0,standard_district,102,0,4,0,102,0,102,xlsx
+2020,Madhya Pradesh,madhya_pradesh,2,Alirajpur,alirajpur,0,standard_district,1,0,1,0,1,0,1,xlsx
+2020,Madhya Pradesh,madhya_pradesh,3,Anuppur,anuppur,0,standard_district,43,0,8,0,43,0,43,xlsx
+2020,Madhya Pradesh,madhya_pradesh,4,Ashok Nagar,ashok_nagar,0,standard_district,162,1,13,0,162,0,162,xlsx
+2020,Madhya Pradesh,madhya_pradesh,5,Balaghat,balaghat,0,standard_district,102,6,14,0,102,0,102,xlsx
+2020,Madhya Pradesh,madhya_pradesh,6,Barwani,barwani,0,standard_district,29,0,1,0,29,0,29,xlsx
+2020,Madhya Pradesh,madhya_pradesh,7,Betul,betul,0,standard_district,88,3,11,0,88,0,88,xlsx
+2020,Madhya Pradesh,madhya_pradesh,8,Bhind,bhind,0,standard_district,303,3,7,0,303,0,303,xlsx
+2020,Madhya Pradesh,madhya_pradesh,9,Bhopal,bhopal,0,standard_district,123,0,28,0,123,0,123,xlsx
+2020,Madhya Pradesh,madhya_pradesh,10,Bhopal Railway,bhopal_railway,1,railway_police,0,0,0,0,0,0,0,xlsx
+2020,Madhya Pradesh,madhya_pradesh,11,Burhanpur,burhanpur,0,standard_district,29,0,2,0,29,0,29,xlsx
+2020,Madhya Pradesh,madhya_pradesh,12,Chhatarpur,chhatarpur,0,standard_district,339,6,15,0,339,0,339,xlsx
+2020,Madhya Pradesh,madhya_pradesh,13,Chhindwara,chhindwara,0,standard_district,89,2,8,0,89,0,89,xlsx
+2020,Madhya Pradesh,madhya_pradesh,14,Damoh,damoh,0,standard_district,215,3,11,0,215,0,215,xlsx
+2020,Madhya Pradesh,madhya_pradesh,15,Datia,datia,0,standard_district,171,5,6,0,171,0,171,xlsx
+2020,Madhya Pradesh,madhya_pradesh,16,Dewas,dewas,0,standard_district,203,0,18,0,203,0,203,xlsx
+2020,Madhya Pradesh,madhya_pradesh,17,Dhar,dhar,0,standard_district,55,0,8,0,55,0,55,xlsx
+2020,Madhya Pradesh,madhya_pradesh,18,Dindori,dindori,0,standard_district,11,0,2,0,11,0,11,xlsx
+2020,Madhya Pradesh,madhya_pradesh,19,Guna,guna,0,standard_district,215,1,10,0,215,0,215,xlsx
+2020,Madhya Pradesh,madhya_pradesh,20,Gwalior,gwalior,0,standard_district,513,8,31,0,513,0,513,xlsx
+2020,Madhya Pradesh,madhya_pradesh,21,Harda,harda,0,standard_district,37,0,5,0,37,0,37,xlsx
+2020,Madhya Pradesh,madhya_pradesh,22,Hoshangabad,hoshangabad,0,standard_district,182,1,16,0,182,0,182,xlsx
+2020,Madhya Pradesh,madhya_pradesh,23,Indore,indore,0,standard_district,64,1,16,0,64,0,64,xlsx
+2020,Madhya Pradesh,madhya_pradesh,24,Indore Railway,indore_railway,1,railway_police,4,0,0,0,4,0,4,xlsx
+2020,Madhya Pradesh,madhya_pradesh,25,Jabalpur,jabalpur,0,standard_district,206,8,10,0,206,0,206,xlsx
+2020,Madhya Pradesh,madhya_pradesh,26,Jabalpur Railway,jabalpur_railway,1,railway_police,0,0,0,0,0,0,0,xlsx
+2020,Madhya Pradesh,madhya_pradesh,27,Jhabua,jhabua,0,standard_district,3,0,0,0,3,0,3,xlsx
+2020,Madhya Pradesh,madhya_pradesh,28,Katni,katni,0,standard_district,68,0,5,0,68,0,68,xlsx
+2020,Madhya Pradesh,madhya_pradesh,29,Khandwa,khandwa,0,standard_district,21,2,7,0,21,0,21,xlsx
+2020,Madhya Pradesh,madhya_pradesh,30,Khargone,khargone,0,standard_district,82,1,10,0,82,0,82,xlsx
+2020,Madhya Pradesh,madhya_pradesh,31,Mandla,mandla,0,standard_district,22,2,4,0,22,0,22,xlsx
+2020,Madhya Pradesh,madhya_pradesh,32,Mandsaur,mandsaur,0,standard_district,127,2,6,0,127,0,127,xlsx
+2020,Madhya Pradesh,madhya_pradesh,33,Morena,morena,0,standard_district,228,3,6,0,228,0,228,xlsx
+2020,Madhya Pradesh,madhya_pradesh,34,Narsinghpur,narsinghpur,0,standard_district,107,0,6,0,107,0,107,xlsx
+2020,Madhya Pradesh,madhya_pradesh,35,Neemuch,neemuch,0,standard_district,32,1,2,0,32,0,32,xlsx
+2020,Madhya Pradesh,madhya_pradesh,36,Panna,panna,0,standard_district,124,2,10,0,124,0,124,xlsx
+2020,Madhya Pradesh,madhya_pradesh,37,Raisen,raisen,0,standard_district,169,2,11,0,169,0,169,xlsx
+2020,Madhya Pradesh,madhya_pradesh,38,Rajgarh,rajgarh,0,standard_district,217,3,16,0,217,0,217,xlsx
+2020,Madhya Pradesh,madhya_pradesh,39,Ratlam,ratlam,0,standard_district,122,1,8,0,122,0,122,xlsx
+2020,Madhya Pradesh,madhya_pradesh,40,Rewa,rewa,0,standard_district,221,0,5,0,221,0,221,xlsx
+2020,Madhya Pradesh,madhya_pradesh,41,Sagar,sagar,0,standard_district,382,2,24,0,382,0,382,xlsx
+2020,Madhya Pradesh,madhya_pradesh,42,Satna,satna,0,standard_district,170,4,18,0,170,0,170,xlsx
+2020,Madhya Pradesh,madhya_pradesh,43,Seoni,seoni,0,standard_district,57,1,12,0,57,0,57,xlsx
+2020,Madhya Pradesh,madhya_pradesh,44,Shahdol,shahdol,0,standard_district,32,0,3,0,32,0,32,xlsx
+2020,Madhya Pradesh,madhya_pradesh,45,Shajapur,shajapur,0,standard_district,145,1,15,0,145,0,145,xlsx
+2020,Madhya Pradesh,madhya_pradesh,46,Sheopur,sheopur,0,standard_district,35,0,1,0,35,0,35,xlsx
+2020,Madhya Pradesh,madhya_pradesh,47,Shivpuri,shivpuri,0,standard_district,344,4,13,0,344,0,344,xlsx
+2020,Madhya Pradesh,madhya_pradesh,48,Sidhi,sidhi,0,standard_district,86,4,2,0,86,0,86,xlsx
+2020,Madhya Pradesh,madhya_pradesh,49,Sehore,sehore,0,standard_district,118,0,20,0,118,0,118,xlsx
+2020,Madhya Pradesh,madhya_pradesh,50,Singrauli,singrauli,0,standard_district,49,0,1,0,49,0,49,xlsx
+2020,Madhya Pradesh,madhya_pradesh,51,Tikamgarh,tikamgarh,0,standard_district,115,2,12,0,115,0,115,xlsx
+2020,Madhya Pradesh,madhya_pradesh,52,Ujjain,ujjain,0,standard_district,216,5,9,0,216,0,216,xlsx
+2020,Madhya Pradesh,madhya_pradesh,53,Umaria,umaria,0,standard_district,32,0,7,0,32,0,32,xlsx
+2020,Madhya Pradesh,madhya_pradesh,54,Vidisha,vidisha,0,standard_district,220,2,28,0,220,0,220,xlsx
+2020,Madhya Pradesh,madhya_pradesh,55,Cyber Crime Cell,cyber_crime_cell,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Madhya Pradesh,madhya_pradesh,56,Niwari,niwari,0,standard_district,69,1,3,0,69,0,69,xlsx
+2020,Maharashtra,maharashtra,1,Ahmednagar,ahmednagar,0,standard_district,144,3,24,0,144,0,144,xlsx
+2020,Maharashtra,maharashtra,2,Akola,akola,0,standard_district,38,1,5,0,38,0,38,xlsx
+2020,Maharashtra,maharashtra,3,Amravati Commr.,amravati_commr,0,urban_rural_or_commissionerate,31,0,15,4,35,0,35,xlsx
+2020,Maharashtra,maharashtra,4,Amravati Rural,amravati_rural,0,urban_rural_or_commissionerate,69,3,11,0,69,0,69,xlsx
+2020,Maharashtra,maharashtra,5,Aurangabad Commr.,aurangabad_commr,0,urban_rural_or_commissionerate,24,1,12,6,30,0,30,xlsx
+2020,Maharashtra,maharashtra,6,Aurangabad Rural,aurangabad_rural,0,urban_rural_or_commissionerate,55,3,5,0,55,0,55,xlsx
+2020,Maharashtra,maharashtra,7,Beed,beed,0,standard_district,131,2,6,16,147,0,147,xlsx
+2020,Maharashtra,maharashtra,8,Bhandara,bhandara,0,standard_district,34,0,5,0,34,0,34,xlsx
+2020,Maharashtra,maharashtra,9,Buldhana,buldhana,0,standard_district,97,1,15,12,109,0,109,xlsx
+2020,Maharashtra,maharashtra,10,Chandrapur,chandrapur,0,standard_district,27,1,7,4,31,0,31,xlsx
+2020,Maharashtra,maharashtra,11,Dhule,dhule,0,standard_district,25,0,0,1,26,0,26,xlsx
+2020,Maharashtra,maharashtra,12,Gadchiroli,gadchiroli,0,standard_district,6,0,1,4,10,0,10,xlsx
+2020,Maharashtra,maharashtra,13,Gondia,gondia,0,standard_district,16,1,3,9,25,0,25,xlsx
+2020,Maharashtra,maharashtra,14,Hingoli,hingoli,0,standard_district,68,4,2,0,68,0,68,xlsx
+2020,Maharashtra,maharashtra,15,Jalgaon,jalgaon,0,standard_district,57,2,4,0,57,0,57,xlsx
+2020,Maharashtra,maharashtra,16,Jalna,jalna,0,standard_district,101,0,6,0,101,0,101,xlsx
+2020,Maharashtra,maharashtra,17,Kolhapur,kolhapur,0,standard_district,88,0,14,0,88,0,88,xlsx
+2020,Maharashtra,maharashtra,18,Latur,latur,0,standard_district,75,4,12,14,89,0,89,xlsx
+2020,Maharashtra,maharashtra,19,Mumbai Commr.,mumbai_commr,0,urban_rural_or_commissionerate,27,1,2,9,36,0,36,xlsx
+2020,Maharashtra,maharashtra,20,Mumbai Railway,mumbai_railway,1,railway_police,0,0,0,0,0,0,0,xlsx
+2020,Maharashtra,maharashtra,21,Nagpur Commr.,nagpur_commr,0,urban_rural_or_commissionerate,41,1,16,1,42,0,42,xlsx
+2020,Maharashtra,maharashtra,22,Nagpur Railway,nagpur_railway,1,railway_police,1,0,0,0,1,0,1,xlsx
+2020,Maharashtra,maharashtra,23,Nagpur Rural,nagpur_rural,0,urban_rural_or_commissionerate,50,3,16,3,53,0,53,xlsx
+2020,Maharashtra,maharashtra,24,Nanded,nanded,0,standard_district,91,0,12,20,111,0,111,xlsx
+2020,Maharashtra,maharashtra,25,Nandurbar,nandurbar,0,standard_district,8,0,0,1,9,0,9,xlsx
+2020,Maharashtra,maharashtra,26,Nasik Commr.,nasik_commr,0,urban_rural_or_commissionerate,18,0,8,0,18,0,18,xlsx
+2020,Maharashtra,maharashtra,27,Nasik Rural,nasik_rural,0,urban_rural_or_commissionerate,38,3,5,0,38,0,38,xlsx
+2020,Maharashtra,maharashtra,28,Navi Mumbai,navi_mumbai,0,standard_district,22,1,4,7,29,0,29,xlsx
+2020,Maharashtra,maharashtra,29,Osmanabad,osmanabad,0,standard_district,63,1,9,0,63,0,63,xlsx
+2020,Maharashtra,maharashtra,30,Palghar,palghar,0,standard_district,3,0,0,0,3,0,3,xlsx
+2020,Maharashtra,maharashtra,31,Parbhani,parbhani,0,standard_district,118,1,6,17,135,0,135,xlsx
+2020,Maharashtra,maharashtra,32,Pune Commr.,pune_commr,0,urban_rural_or_commissionerate,26,2,5,1,27,0,27,xlsx
+2020,Maharashtra,maharashtra,33,Pune Railway,pune_railway,1,railway_police,0,0,0,1,1,0,1,xlsx
+2020,Maharashtra,maharashtra,34,Pune Rural,pune_rural,0,urban_rural_or_commissionerate,159,2,28,2,161,0,161,xlsx
+2020,Maharashtra,maharashtra,35,Raigad,raigad,0,standard_district,25,0,4,0,25,0,25,xlsx
+2020,Maharashtra,maharashtra,36,Ratnagiri,ratnagiri,0,standard_district,6,0,0,9,15,0,15,xlsx
+2020,Maharashtra,maharashtra,37,Sangli,sangli,0,standard_district,74,1,13,24,98,0,98,xlsx
+2020,Maharashtra,maharashtra,38,Satara,satara,0,standard_district,84,2,11,26,110,0,110,xlsx
+2020,Maharashtra,maharashtra,39,Sindhudurg,sindhudurg,0,standard_district,3,0,2,4,7,0,7,xlsx
+2020,Maharashtra,maharashtra,40,Solapur Commr.,solapur_commr,0,urban_rural_or_commissionerate,26,2,8,4,30,0,30,xlsx
+2020,Maharashtra,maharashtra,41,Solapur Rural,solapur_rural,0,urban_rural_or_commissionerate,187,6,25,4,191,0,191,xlsx
+2020,Maharashtra,maharashtra,42,Thane Commr.,thane_commr,0,urban_rural_or_commissionerate,21,0,4,2,23,0,23,xlsx
+2020,Maharashtra,maharashtra,43,Thane Rural,thane_rural,0,urban_rural_or_commissionerate,6,0,0,2,8,0,8,xlsx
+2020,Maharashtra,maharashtra,44,Wardha,wardha,0,standard_district,35,5,7,0,35,0,35,xlsx
+2020,Maharashtra,maharashtra,45,Washim,washim,0,standard_district,52,0,4,0,52,0,52,xlsx
+2020,Maharashtra,maharashtra,46,Yavatmal,yavatmal,0,standard_district,58,2,6,1,59,0,59,xlsx
+2020,Maharashtra,maharashtra,47,Pimpri Chinchwad City,pimpri_chinchwad_city,0,urban_rural_or_commissionerate,20,2,8,1,21,0,21,xlsx
+2020,Maharashtra,maharashtra,48,Aurangabad Railway,aurangabad_railway,1,railway_police,0,0,0,0,0,0,0,xlsx
+2020,Maharashtra,maharashtra,49,Mira Bhayandar Vasai Virar Commr.,mira_bhayandar_vasai_virar_commr,0,urban_rural_or_commissionerate,11,0,1,1,12,0,12,xlsx
+2020,Manipur,manipur,1,Bishnupur,bishnupur,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Manipur,manipur,2,Chandel,chandel,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Manipur,manipur,3,Churachandpur,churachandpur,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Manipur,manipur,4,CID,cid,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Manipur,manipur,5,Imphal East,imphal_east,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Manipur,manipur,6,Imphal West,imphal_west,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Manipur,manipur,7,Senapati,senapati,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Manipur,manipur,8,Tamenglong,tamenglong,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Manipur,manipur,9,Thoubal,thoubal,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Manipur,manipur,10,Ukhrul,ukhrul,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Manipur,manipur,11,Kakching,kakching,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Manipur,manipur,12,Kamjong,kamjong,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Manipur,manipur,13,Kangpokpi,kangpokpi,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Manipur,manipur,14,Jiribam,jiribam,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Manipur,manipur,15,Noney,noney,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Manipur,manipur,16,Pherzawl,pherzawl,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Manipur,manipur,17,Tengnoupal,tengnoupal,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Manipur,manipur,18,Narcotic,narcotic,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Meghalaya,meghalaya,1,Garo Hills East,garo_hills_east,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Meghalaya,meghalaya,2,Garo Hills North,garo_hills_north,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Meghalaya,meghalaya,3,Garo Hills South,garo_hills_south,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Meghalaya,meghalaya,4,Garo Hills South West,garo_hills_south_west,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Meghalaya,meghalaya,5,Garo Hills West,garo_hills_west,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Meghalaya,meghalaya,6,Jaintia Hills West,jaintia_hills_west,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Meghalaya,meghalaya,7,Jaintia Hills East,jaintia_hills_east,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Meghalaya,meghalaya,8,Khasi Hills East,khasi_hills_east,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Meghalaya,meghalaya,9,Khasi Hills South West,khasi_hills_south_west,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Meghalaya,meghalaya,10,Khasi Hills West,khasi_hills_west,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Meghalaya,meghalaya,11,Ri-Bhoi,ri_bhoi,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Meghalaya,meghalaya,12,Cyber Cell,cyber_cell,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Mizoram,mizoram,1,Aizawl,aizawl,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Mizoram,mizoram,2,Champhai,champhai,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Mizoram,mizoram,3,Kolasib,kolasib,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Mizoram,mizoram,4,Lawngtlai,lawngtlai,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Mizoram,mizoram,5,Lunglei,lunglei,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Mizoram,mizoram,6,Mamit,mamit,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Mizoram,mizoram,7,Saiha,saiha,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Mizoram,mizoram,8,Serchhip,serchhip,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Mizoram,mizoram,9,Spl Narcotic,spl_narcotic,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Mizoram,mizoram,10,Saitual,saitual,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Mizoram,mizoram,11,Khawzawl,khawzawl,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Mizoram,mizoram,12,Hnahthial,hnahthial,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Mizoram,mizoram,13,Cyber,cyber,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Nagaland,nagaland,1,Dimapur,dimapur,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Nagaland,nagaland,2,Kiphire,kiphire,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Nagaland,nagaland,3,Kohima,kohima,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Nagaland,nagaland,4,Longleng,longleng,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Nagaland,nagaland,5,Mokokchung,mokokchung,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Nagaland,nagaland,6,Mon,mon,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Nagaland,nagaland,7,Peren,peren,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Nagaland,nagaland,8,Phek,phek,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Nagaland,nagaland,9,Tuensang,tuensang,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Nagaland,nagaland,10,Wokha,wokha,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Nagaland,nagaland,11,Zunheboto,zunheboto,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Odisha,odisha,1,Angul,angul,0,standard_district,99,2,13,0,99,0,99,xlsx
+2020,Odisha,odisha,2,Balasore,balasore,0,standard_district,113,1,5,0,113,0,113,xlsx
+2020,Odisha,odisha,3,Baragarh,baragarh,0,standard_district,61,2,5,0,61,0,61,xlsx
+2020,Odisha,odisha,4,Berhampur,berhampur,0,standard_district,27,0,4,0,27,0,27,xlsx
+2020,Odisha,odisha,5,Bhadrak,bhadrak,0,standard_district,79,0,7,0,79,0,79,xlsx
+2020,Odisha,odisha,6,Bolangir,bolangir,0,standard_district,97,0,3,0,97,0,97,xlsx
+2020,Odisha,odisha,7,Boudh,boudh,0,standard_district,24,0,2,0,24,0,24,xlsx
+2020,Odisha,odisha,8,Cuttack,cuttack,0,standard_district,140,1,5,0,140,0,140,xlsx
+2020,Odisha,odisha,9,DCP BBSR,dcp_bbsr,0,urban_rural_or_commissionerate,80,1,8,0,80,0,80,xlsx
+2020,Odisha,odisha,10,DCP CTC,dcp_ctc,0,urban_rural_or_commissionerate,53,1,4,0,53,0,53,xlsx
+2020,Odisha,odisha,11,Deogarh,deogarh,0,standard_district,28,1,1,0,28,0,28,xlsx
+2020,Odisha,odisha,12,Dhenkanal,dhenkanal,0,standard_district,89,0,6,0,89,0,89,xlsx
+2020,Odisha,odisha,13,Gajapati,gajapati,0,standard_district,5,0,1,0,5,0,5,xlsx
+2020,Odisha,odisha,14,Ganjam,ganjam,0,standard_district,87,5,10,0,87,0,87,xlsx
+2020,Odisha,odisha,15,Jagatsinghpur,jagatsinghpur,0,standard_district,106,1,12,0,106,0,106,xlsx
+2020,Odisha,odisha,16,Jajpur,jajpur,0,standard_district,178,4,12,0,178,0,178,xlsx
+2020,Odisha,odisha,17,Jharsuguda,jharsuguda,0,standard_district,45,1,6,0,45,0,45,xlsx
+2020,Odisha,odisha,18,Kalahandi,kalahandi,0,standard_district,61,1,14,0,61,0,61,xlsx
+2020,Odisha,odisha,19,Kandhamal,kandhamal,0,standard_district,15,0,1,0,15,0,15,xlsx
+2020,Odisha,odisha,20,Kendrapara,kendrapara,0,standard_district,109,0,7,0,109,0,109,xlsx
+2020,Odisha,odisha,21,Keonjhar,keonjhar,0,standard_district,30,0,4,0,30,0,30,xlsx
+2020,Odisha,odisha,22,Khurda,khurda,0,standard_district,38,2,4,0,38,0,38,xlsx
+2020,Odisha,odisha,23,Koraput,koraput,0,standard_district,14,0,1,0,14,0,14,xlsx
+2020,Odisha,odisha,24,Malkangiri,malkangiri,0,standard_district,8,0,0,0,8,0,8,xlsx
+2020,Odisha,odisha,25,Mayurbhanj,mayurbhanj,0,standard_district,57,0,13,0,57,0,57,xlsx
+2020,Odisha,odisha,26,Nayagarh,nayagarh,0,standard_district,42,0,0,0,42,0,42,xlsx
+2020,Odisha,odisha,27,Nabarangpur,nabarangpur,0,standard_district,26,1,1,0,26,0,26,xlsx
+2020,Odisha,odisha,28,Nuapada,nuapada,0,standard_district,39,1,2,0,39,0,39,xlsx
+2020,Odisha,odisha,29,Puri,puri,0,standard_district,145,1,19,0,145,0,145,xlsx
+2020,Odisha,odisha,30,Rayagada,rayagada,0,standard_district,26,0,3,0,26,0,26,xlsx
+2020,Odisha,odisha,31,Rourkela,rourkela,0,standard_district,14,1,3,0,14,0,14,xlsx
+2020,Odisha,odisha,32,Sambalpur,sambalpur,0,standard_district,35,0,3,0,35,0,35,xlsx
+2020,Odisha,odisha,33,Sonepur,sonepur,0,standard_district,50,1,1,0,50,0,50,xlsx
+2020,Odisha,odisha,34,SRP(Cuttack),srp_cuttack,1,railway_police,2,0,0,0,2,0,2,xlsx
+2020,Odisha,odisha,35,SRP(Rourkela),srp_rourkela,1,railway_police,4,0,0,0,4,0,4,xlsx
+2020,Odisha,odisha,36,Sundargarh,sundargarh,0,standard_district,20,0,2,0,20,0,20,xlsx
+2020,Odisha,odisha,37,CID CB,cid_cb,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Punjab,punjab,1,Amritsar Rural,amritsar_rural,0,urban_rural_or_commissionerate,2,0,0,2,4,0,4,xlsx
+2020,Punjab,punjab,2,Barnala,barnala,0,standard_district,2,0,0,1,3,0,3,xlsx
+2020,Punjab,punjab,3,Batala,batala,0,standard_district,2,0,0,0,2,0,2,xlsx
+2020,Punjab,punjab,4,Bathinda,bathinda,0,standard_district,13,1,3,0,13,0,13,xlsx
+2020,Punjab,punjab,5,CP Amritsar,cp_amritsar,0,urban_rural_or_commissionerate,4,0,0,2,6,0,6,xlsx
+2020,Punjab,punjab,6,CP Jalandhar,cp_jalandhar,0,urban_rural_or_commissionerate,0,0,0,5,5,0,5,xlsx
+2020,Punjab,punjab,7,CP Ludhiana,cp_ludhiana,0,urban_rural_or_commissionerate,3,0,0,0,3,0,3,xlsx
+2020,Punjab,punjab,8,Faridkot,faridkot,0,standard_district,3,0,0,2,5,0,5,xlsx
+2020,Punjab,punjab,9,Fatehgarh Sahib,fatehgarh_sahib,0,standard_district,2,0,0,2,4,0,4,xlsx
+2020,Punjab,punjab,10,Fazilka,fazilka,0,standard_district,8,0,2,4,12,0,12,xlsx
+2020,Punjab,punjab,11,Ferozepur,ferozepur,0,standard_district,4,0,0,0,4,0,4,xlsx
+2020,Punjab,punjab,12,GRP,grp,1,railway_police,0,0,0,0,0,0,0,xlsx
+2020,Punjab,punjab,13,Gurdaspur,gurdaspur,0,standard_district,0,0,0,4,4,0,4,xlsx
+2020,Punjab,punjab,14,Hoshiarpur,hoshiarpur,0,standard_district,6,1,0,2,8,0,8,xlsx
+2020,Punjab,punjab,15,Jalandhar Rural,jalandhar_rural,0,urban_rural_or_commissionerate,9,1,1,5,14,0,14,xlsx
+2020,Punjab,punjab,16,Kapurthala,kapurthala,0,standard_district,2,1,0,1,3,0,3,xlsx
+2020,Punjab,punjab,17,Khanna,khanna,0,standard_district,2,0,0,1,3,0,3,xlsx
+2020,Punjab,punjab,18,Ludhiana Rural,ludhiana_rural,0,urban_rural_or_commissionerate,0,0,0,3,3,0,3,xlsx
+2020,Punjab,punjab,19,Mansa,mansa,0,standard_district,8,0,6,3,11,0,11,xlsx
+2020,Punjab,punjab,20,Moga,moga,0,standard_district,7,0,2,0,7,0,7,xlsx
+2020,Punjab,punjab,21,Muktsar,muktsar,0,standard_district,20,0,4,1,21,0,21,xlsx
+2020,Punjab,punjab,22,Pathankot,pathankot,0,standard_district,4,0,1,0,4,0,4,xlsx
+2020,Punjab,punjab,23,Patiala,patiala,0,standard_district,4,1,0,3,7,0,7,xlsx
+2020,Punjab,punjab,24,Ropar,ropar,0,standard_district,1,0,1,0,1,0,1,xlsx
+2020,Punjab,punjab,25,Sangrur,sangrur,0,standard_district,4,0,0,4,8,0,8,xlsx
+2020,Punjab,punjab,26,SAS Nagar,sas_nagar,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Punjab,punjab,27,SBS Nagar,sbs_nagar,0,standard_district,2,0,0,0,2,0,2,xlsx
+2020,Punjab,punjab,28,Tarn Taran,tarn_taran,0,standard_district,7,1,4,1,8,0,8,xlsx
+2020,Punjab,punjab,29,Bureau of Investigation,bureau_of_investigation,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Punjab,punjab,30,Intelligence Wing,intelligence_wing,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Punjab,punjab,31,NRI Wing,nri_wing,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Punjab,punjab,32,Special Task Force,special_task_force,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Rajasthan,rajasthan,1,Ajmer,ajmer,0,standard_district,312,1,18,7,319,0,319,xlsx
+2020,Rajasthan,rajasthan,2,Alwar,alwar,0,standard_district,322,1,24,2,324,0,324,xlsx
+2020,Rajasthan,rajasthan,3,Banswara,banswara,0,standard_district,11,0,0,0,11,0,11,xlsx
+2020,Rajasthan,rajasthan,4,Baran,baran,0,standard_district,158,0,6,3,161,0,161,xlsx
+2020,Rajasthan,rajasthan,5,Barmer,barmer,0,standard_district,273,3,13,12,285,0,285,xlsx
+2020,Rajasthan,rajasthan,6,Bharatpur,bharatpur,0,standard_district,439,5,16,2,441,0,441,xlsx
+2020,Rajasthan,rajasthan,7,Bhilwara,bhilwara,0,standard_district,137,0,7,2,139,0,139,xlsx
+2020,Rajasthan,rajasthan,8,Bikaner,bikaner,0,standard_district,237,5,19,5,242,0,242,xlsx
+2020,Rajasthan,rajasthan,9,Bundi,bundi,0,standard_district,126,1,6,1,127,0,127,xlsx
+2020,Rajasthan,rajasthan,10,Chittorgarh,chittorgarh,0,standard_district,164,1,12,6,170,0,170,xlsx
+2020,Rajasthan,rajasthan,11,Churu,churu,0,standard_district,235,4,18,1,236,0,236,xlsx
+2020,Rajasthan,rajasthan,12,Dausa,dausa,0,standard_district,130,2,10,1,131,0,131,xlsx
+2020,Rajasthan,rajasthan,13,Dholpur,dholpur,0,standard_district,249,2,8,1,250,0,250,xlsx
+2020,Rajasthan,rajasthan,14,Dungarpur,dungarpur,0,standard_district,10,0,1,0,10,0,10,xlsx
+2020,Rajasthan,rajasthan,15,GRP Ajmer,grp_ajmer,1,railway_police,1,0,0,0,1,0,1,xlsx
+2020,Rajasthan,rajasthan,16,GRP Jodhpur,grp_jodhpur,1,railway_police,1,1,0,1,2,0,2,xlsx
+2020,Rajasthan,rajasthan,17,Ganganagar,ganganagar,0,standard_district,361,7,39,6,367,0,367,xlsx
+2020,Rajasthan,rajasthan,18,Hanumangarh,hanumangarh,0,standard_district,308,6,35,4,312,0,312,xlsx
+2020,Rajasthan,rajasthan,19,Jaipur East,jaipur_east,0,standard_district,51,2,10,2,53,0,53,xlsx
+2020,Rajasthan,rajasthan,20,Jaipur North,jaipur_north,0,standard_district,28,0,2,1,29,0,29,xlsx
+2020,Rajasthan,rajasthan,21,Jaipur Rural,jaipur_rural,0,urban_rural_or_commissionerate,164,1,14,1,165,0,165,xlsx
+2020,Rajasthan,rajasthan,22,Jaipur South,jaipur_south,0,standard_district,70,2,13,1,71,0,71,xlsx
+2020,Rajasthan,rajasthan,23,Jaipur West,jaipur_west,0,standard_district,79,1,11,3,82,0,82,xlsx
+2020,Rajasthan,rajasthan,24,Jaisalmer,jaisalmer,0,standard_district,101,3,1,7,108,0,108,xlsx
+2020,Rajasthan,rajasthan,25,Jalore,jalore,0,standard_district,188,3,11,5,193,0,193,xlsx
+2020,Rajasthan,rajasthan,26,Jhalawar,jhalawar,0,standard_district,148,5,22,2,150,0,150,xlsx
+2020,Rajasthan,rajasthan,27,Jhunjhunu,jhunjhunu,0,standard_district,195,3,10,0,195,0,195,xlsx
+2020,Rajasthan,rajasthan,28,Jodhpur East,jodhpur_east,0,standard_district,62,0,4,4,66,0,66,xlsx
+2020,Rajasthan,rajasthan,29,Jodhpur West,jodhpur_west,0,standard_district,84,2,3,8,92,0,92,xlsx
+2020,Rajasthan,rajasthan,30,Jodhpur Rural,jodhpur_rural,0,urban_rural_or_commissionerate,192,3,11,8,200,0,200,xlsx
+2020,Rajasthan,rajasthan,31,Karauli,karauli,0,standard_district,135,2,5,0,135,0,135,xlsx
+2020,Rajasthan,rajasthan,32,Kota City,kota_city,0,urban_rural_or_commissionerate,98,0,21,0,98,0,98,xlsx
+2020,Rajasthan,rajasthan,33,Kota Rural,kota_rural,0,urban_rural_or_commissionerate,107,0,7,1,108,0,108,xlsx
+2020,Rajasthan,rajasthan,34,Nagaur,nagaur,0,standard_district,319,7,21,2,321,0,321,xlsx
+2020,Rajasthan,rajasthan,35,Pali,pali,0,standard_district,284,2,10,1,285,0,285,xlsx
+2020,Rajasthan,rajasthan,36,Pratapgarh,pratapgarh,0,standard_district,32,0,1,3,35,0,35,xlsx
+2020,Rajasthan,rajasthan,37,Rajsamand,rajsamand,0,standard_district,103,0,2,5,108,0,108,xlsx
+2020,Rajasthan,rajasthan,38,Sawai Madhopur,sawai_madhopur,0,standard_district,127,1,5,2,129,0,129,xlsx
+2020,Rajasthan,rajasthan,39,Sikar,sikar,0,standard_district,219,4,17,2,221,0,221,xlsx
+2020,Rajasthan,rajasthan,40,Sirohi,sirohi,0,standard_district,82,2,6,1,83,0,83,xlsx
+2020,Rajasthan,rajasthan,41,Tonk,tonk,0,standard_district,246,1,13,5,251,0,251,xlsx
+2020,Rajasthan,rajasthan,42,Udaipur,udaipur,0,standard_district,76,1,13,1,77,0,77,xlsx
+2020,Rajasthan,rajasthan,43,Jaipur Metro,jaipur_metro,1,railway_police,0,0,0,0,0,0,0,xlsx
+2020,Rajasthan,rajasthan,44,SCRB,scrb,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Rajasthan,rajasthan,45,SOG,sog,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Rajasthan,rajasthan,46,SSB,ssb,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Rajasthan,rajasthan,47,Jaipur Crime,jaipur_crime,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Rajasthan,rajasthan,48,Bhiwadi,bhiwadi,0,standard_district,231,0,11,3,234,0,234,xlsx
+2020,Sikkim,sikkim,1,East,east,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Sikkim,sikkim,2,North,north,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Sikkim,sikkim,3,South,south,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Sikkim,sikkim,4,West,west,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Tamil Nadu,tamil_nadu,1,Ariyalur,ariyalur,0,standard_district,29,0,3,0,29,0,29,xlsx
+2020,Tamil Nadu,tamil_nadu,2,Chennai,chennai,0,standard_district,5,1,3,7,12,0,12,xlsx
+2020,Tamil Nadu,tamil_nadu,3,Coimbatore,coimbatore,0,standard_district,19,0,3,5,24,0,24,xlsx
+2020,Tamil Nadu,tamil_nadu,4,Coimbatore City,coimbatore_city,0,urban_rural_or_commissionerate,0,0,0,3,3,0,3,xlsx
+2020,Tamil Nadu,tamil_nadu,5,Cuddalore,cuddalore,0,standard_district,43,2,4,2,45,0,45,xlsx
+2020,Tamil Nadu,tamil_nadu,6,Dharmapuri,dharmapuri,0,standard_district,13,0,4,0,13,0,13,xlsx
+2020,Tamil Nadu,tamil_nadu,7,Dindigul,dindigul,0,standard_district,52,4,7,1,53,0,53,xlsx
+2020,Tamil Nadu,tamil_nadu,8,Erode,erode,0,standard_district,32,2,6,1,33,0,33,xlsx
+2020,Tamil Nadu,tamil_nadu,9,Kanchipuram,kanchipuram,0,standard_district,10,2,2,0,10,0,10,xlsx
+2020,Tamil Nadu,tamil_nadu,10,Kanyakumari,kanyakumari,0,standard_district,7,1,2,1,8,0,8,xlsx
+2020,Tamil Nadu,tamil_nadu,11,Karur,karur,0,standard_district,21,3,1,0,21,0,21,xlsx
+2020,Tamil Nadu,tamil_nadu,12,Krishnagiri,krishnagiri,0,standard_district,9,2,4,0,9,0,9,xlsx
+2020,Tamil Nadu,tamil_nadu,13,Madurai,madurai,0,standard_district,87,3,4,1,88,0,88,xlsx
+2020,Tamil Nadu,tamil_nadu,14,Madurai City,madurai_city,0,urban_rural_or_commissionerate,33,2,6,0,33,0,33,xlsx
+2020,Tamil Nadu,tamil_nadu,15,Nagapattinam,nagapattinam,0,standard_district,33,2,1,0,33,0,33,xlsx
+2020,Tamil Nadu,tamil_nadu,16,Namakkal,namakkal,0,standard_district,31,0,3,1,32,0,32,xlsx
+2020,Tamil Nadu,tamil_nadu,17,Nilgiris,nilgiris,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Tamil Nadu,tamil_nadu,18,Perambalur,perambalur,0,standard_district,12,1,0,0,12,0,12,xlsx
+2020,Tamil Nadu,tamil_nadu,19,Pudukottai,pudukottai,0,standard_district,55,1,0,0,55,0,55,xlsx
+2020,Tamil Nadu,tamil_nadu,20,Ramnathapuram,ramnathapuram,0,standard_district,49,4,5,0,49,0,49,xlsx
+2020,Tamil Nadu,tamil_nadu,21,Railway Chennai,railway_chennai,1,railway_police,0,0,0,0,0,0,0,xlsx
+2020,Tamil Nadu,tamil_nadu,22,Railway Trichy,railway_trichy,1,railway_police,0,0,0,0,0,0,0,xlsx
+2020,Tamil Nadu,tamil_nadu,23,Salem,salem,0,standard_district,29,1,2,2,31,0,31,xlsx
+2020,Tamil Nadu,tamil_nadu,24,Salem City,salem_city,0,urban_rural_or_commissionerate,3,0,0,2,5,0,5,xlsx
+2020,Tamil Nadu,tamil_nadu,25,Sivagangai,sivagangai,0,standard_district,62,1,2,0,62,0,62,xlsx
+2020,Tamil Nadu,tamil_nadu,26,Thanjavur,thanjavur,0,standard_district,73,3,3,2,75,0,75,xlsx
+2020,Tamil Nadu,tamil_nadu,27,Theni,theni,0,standard_district,54,2,11,0,54,0,54,xlsx
+2020,Tamil Nadu,tamil_nadu,28,Thirunelveli,thirunelveli,0,standard_district,60,1,4,0,60,0,60,xlsx
+2020,Tamil Nadu,tamil_nadu,29,Thirunelveli City,thirunelveli_city,0,urban_rural_or_commissionerate,13,2,0,0,13,0,13,xlsx
+2020,Tamil Nadu,tamil_nadu,30,Thiruvallur,thiruvallur,0,standard_district,2,0,0,7,9,0,9,xlsx
+2020,Tamil Nadu,tamil_nadu,31,Thiruvannamalai,thiruvannamalai,0,standard_district,45,3,3,0,45,0,45,xlsx
+2020,Tamil Nadu,tamil_nadu,32,Thiruvarur,thiruvarur,0,standard_district,19,0,0,0,19,0,19,xlsx
+2020,Tamil Nadu,tamil_nadu,33,Thoothukudi,thoothukudi,0,standard_district,43,8,2,0,43,0,43,xlsx
+2020,Tamil Nadu,tamil_nadu,34,Tiruppur,tiruppur,0,standard_district,30,0,4,0,30,0,30,xlsx
+2020,Tamil Nadu,tamil_nadu,35,Tiruppur City,tiruppur_city,0,urban_rural_or_commissionerate,0,0,0,0,0,0,0,xlsx
+2020,Tamil Nadu,tamil_nadu,36,Trichy,trichy,0,standard_district,48,2,3,1,49,0,49,xlsx
+2020,Tamil Nadu,tamil_nadu,37,Trichy City,trichy_city,0,urban_rural_or_commissionerate,8,0,0,0,8,0,8,xlsx
+2020,Tamil Nadu,tamil_nadu,38,Vellore,vellore,0,standard_district,12,1,7,0,12,0,12,xlsx
+2020,Tamil Nadu,tamil_nadu,39,Villupuram,villupuram,0,standard_district,54,3,1,0,54,0,54,xlsx
+2020,Tamil Nadu,tamil_nadu,40,Virudhunagar,virudhunagar,0,standard_district,49,2,5,0,49,1,50,xlsx
+2020,Tamil Nadu,tamil_nadu,41,Cyber Cell,cyber_cell,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Tamil Nadu,tamil_nadu,42,Other Units,other_units,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Tamil Nadu,tamil_nadu,43,Chengalpattu,chengalpattu,0,standard_district,9,1,4,0,9,0,9,xlsx
+2020,Tamil Nadu,tamil_nadu,44,Kallakurichi,kallakurichi,0,standard_district,31,0,0,0,31,0,31,xlsx
+2020,Tamil Nadu,tamil_nadu,45,Ranipet,ranipet,0,standard_district,2,1,0,0,2,0,2,xlsx
+2020,Tamil Nadu,tamil_nadu,46,Tiruppattur,tiruppattur,0,standard_district,10,1,1,0,10,0,10,xlsx
+2020,Tamil Nadu,tamil_nadu,47,Tenkasi,tenkasi,0,standard_district,41,3,6,0,41,0,41,xlsx
+2020,Telangana,telangana,1,Cyberabad Commissionerate,cyberabad_commissionerate,0,urban_rural_or_commissionerate,169,3,33,10,179,0,179,xlsx
+2020,Telangana,telangana,2,Hyderabad Commissionerate,hyderabad_commissionerate,0,urban_rural_or_commissionerate,101,1,38,26,127,0,127,xlsx
+2020,Telangana,telangana,3,Karimnagar Commissionerate,karimnagar_commissionerate,0,urban_rural_or_commissionerate,101,0,12,11,112,0,112,xlsx
+2020,Telangana,telangana,4,Khammam Commissionerate,khammam_commissionerate,0,urban_rural_or_commissionerate,83,3,7,0,83,0,83,xlsx
+2020,Telangana,telangana,5,Nizamabad Commissionerate,nizamabad_commissionerate,0,urban_rural_or_commissionerate,54,1,3,6,60,0,60,xlsx
+2020,Telangana,telangana,6,Rachakonda Commissionerate,rachakonda_commissionerate,0,urban_rural_or_commissionerate,277,5,57,6,283,0,283,xlsx
+2020,Telangana,telangana,7,Ramagundam Commissionerate,ramagundam_commissionerate,0,urban_rural_or_commissionerate,115,0,6,3,118,0,118,xlsx
+2020,Telangana,telangana,8,Siddipet Commissionerate,siddipet_commissionerate,0,urban_rural_or_commissionerate,91,0,4,5,96,0,96,xlsx
+2020,Telangana,telangana,9,Warangal Commissionerate,warangal_commissionerate,0,urban_rural_or_commissionerate,60,3,3,11,71,0,71,xlsx
+2020,Telangana,telangana,10,Adilabad,adilabad,0,standard_district,14,0,2,0,14,0,14,xlsx
+2020,Telangana,telangana,11,Bhadradri Kothagudem,bhadradri_kothagudem,0,standard_district,43,0,3,1,44,0,44,xlsx
+2020,Telangana,telangana,12,Jagityal,jagityal,0,standard_district,127,0,4,1,128,0,128,xlsx
+2020,Telangana,telangana,13,Jayashankar Bhupalpalli,jayashankar_bhupalpalli,0,standard_district,25,1,2,1,26,0,26,xlsx
+2020,Telangana,telangana,14,Jogulamba Gadwal,jogulamba_gadwal,0,standard_district,25,0,2,2,27,0,27,xlsx
+2020,Telangana,telangana,15,Kamareddy,kamareddy,0,standard_district,50,1,2,6,56,0,56,xlsx
+2020,Telangana,telangana,16,Kumaram Bheem Asifabad,kumaram_bheem_asifabad,0,standard_district,27,0,2,0,27,0,27,xlsx
+2020,Telangana,telangana,17,Mahabubabad,mahabubabad,0,standard_district,16,1,0,0,16,0,16,xlsx
+2020,Telangana,telangana,18,Mahabubnagar,mahabubnagar,0,standard_district,24,1,2,2,26,0,26,xlsx
+2020,Telangana,telangana,19,Medak,medak,0,standard_district,26,0,1,3,29,0,29,xlsx
+2020,Telangana,telangana,20,Nagarkurnool,nagarkurnool,0,standard_district,47,0,8,0,47,0,47,xlsx
+2020,Telangana,telangana,21,Nalgonda,nalgonda,0,standard_district,72,1,13,2,74,0,74,xlsx
+2020,Telangana,telangana,22,Nirmal,nirmal,0,standard_district,9,1,1,4,13,0,13,xlsx
+2020,Telangana,telangana,23,Rajanna Siricilla,rajanna_siricilla,0,standard_district,76,1,3,8,84,0,84,xlsx
+2020,Telangana,telangana,24,Sangareddy,sangareddy,0,standard_district,40,3,3,1,41,0,41,xlsx
+2020,Telangana,telangana,25,Suryapet,suryapet,0,standard_district,63,0,1,2,65,0,65,xlsx
+2020,Telangana,telangana,26,Vikarabad,vikarabad,0,standard_district,45,1,6,3,48,0,48,xlsx
+2020,Telangana,telangana,27,Wanaparthy,wanaparthy,0,standard_district,37,0,5,1,38,0,38,xlsx
+2020,Telangana,telangana,28,Railway Police Secunderabad,railway_police_secunderabad,1,railway_police,0,0,0,0,0,0,0,xlsx
+2020,Telangana,telangana,29,Mulug,mulug,0,standard_district,9,0,1,0,9,0,9,xlsx
+2020,Telangana,telangana,30,Narayanpet,narayanpet,0,standard_district,16,1,1,2,18,0,18,xlsx
+2020,Tripura,tripura,1,Dhalai,dhalai,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Tripura,tripura,2,Gomati,gomati,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Tripura,tripura,3,GRP,grp,1,railway_police,0,0,0,0,0,0,0,xlsx
+2020,Tripura,tripura,4,Kowai,kowai,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Tripura,tripura,5,North,north,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Tripura,tripura,6,Sipahijala,sipahijala,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Tripura,tripura,7,South,south,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Tripura,tripura,8,Unakoti,unakoti,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Tripura,tripura,9,West,west,0,standard_district,0,0,0,2,2,0,2,xlsx
+2020,Uttar Pradesh,uttar_pradesh,1,Agra,agra,0,standard_district,144,3,13,0,144,0,144,xlsx
+2020,Uttar Pradesh,uttar_pradesh,2,Aligarh,aligarh,0,standard_district,171,8,15,0,171,0,171,xlsx
+2020,Uttar Pradesh,uttar_pradesh,3,Prayagraj,prayagraj,0,standard_district,562,12,24,0,562,0,562,xlsx
+2020,Uttar Pradesh,uttar_pradesh,4,Ambedkar Nagar,ambedkar_nagar,0,standard_district,13,3,0,0,13,0,13,xlsx
+2020,Uttar Pradesh,uttar_pradesh,5,Amethi,amethi,0,standard_district,290,2,10,0,290,0,290,xlsx
+2020,Uttar Pradesh,uttar_pradesh,6,Amroha,amroha,0,standard_district,72,3,3,0,72,0,72,xlsx
+2020,Uttar Pradesh,uttar_pradesh,7,Auraiya,auraiya,0,standard_district,150,3,7,0,150,0,150,xlsx
+2020,Uttar Pradesh,uttar_pradesh,8,Azamgarh,azamgarh,0,standard_district,38,4,3,199,237,0,237,xlsx
+2020,Uttar Pradesh,uttar_pradesh,9,Badaun,badaun,0,standard_district,95,4,4,0,95,0,95,xlsx
+2020,Uttar Pradesh,uttar_pradesh,10,Baghpat,baghpat,0,standard_district,47,4,2,0,47,0,47,xlsx
+2020,Uttar Pradesh,uttar_pradesh,11,Bahraich,bahraich,0,standard_district,352,2,12,0,352,0,352,xlsx
+2020,Uttar Pradesh,uttar_pradesh,12,Ballia,ballia,0,standard_district,92,0,0,0,92,0,92,xlsx
+2020,Uttar Pradesh,uttar_pradesh,13,Balrampur,balrampur,0,standard_district,20,2,2,143,163,0,163,xlsx
+2020,Uttar Pradesh,uttar_pradesh,14,Banda,banda,0,standard_district,189,5,22,0,189,0,189,xlsx
+2020,Uttar Pradesh,uttar_pradesh,15,Barabanki,barabanki,0,standard_district,36,2,23,196,232,0,232,xlsx
+2020,Uttar Pradesh,uttar_pradesh,16,Bareilly,bareilly,0,standard_district,158,1,11,0,158,0,158,xlsx
+2020,Uttar Pradesh,uttar_pradesh,17,Basti,basti,0,standard_district,156,1,14,0,156,0,156,xlsx
+2020,Uttar Pradesh,uttar_pradesh,18,Bijnor,bijnor,0,standard_district,86,3,8,0,86,0,86,xlsx
+2020,Uttar Pradesh,uttar_pradesh,19,Bulandshahar,bulandshahar,0,standard_district,164,5,18,0,164,0,164,xlsx
+2020,Uttar Pradesh,uttar_pradesh,20,Chandoli,chandoli,0,standard_district,73,0,7,63,136,0,136,xlsx
+2020,Uttar Pradesh,uttar_pradesh,21,Chitrakoot,chitrakoot,0,standard_district,102,0,7,0,102,0,102,xlsx
+2020,Uttar Pradesh,uttar_pradesh,22,Deoria,deoria,0,standard_district,0,0,0,124,124,0,124,xlsx
+2020,Uttar Pradesh,uttar_pradesh,23,Etah,etah,0,standard_district,168,3,2,0,168,0,168,xlsx
+2020,Uttar Pradesh,uttar_pradesh,24,Etawah,etawah,0,standard_district,95,1,2,0,95,0,95,xlsx
+2020,Uttar Pradesh,uttar_pradesh,25,Ayodhya,ayodhya,0,standard_district,35,7,7,180,215,0,215,xlsx
+2020,Uttar Pradesh,uttar_pradesh,26,Fatehgarh,fatehgarh,0,standard_district,88,2,4,0,88,0,88,xlsx
+2020,Uttar Pradesh,uttar_pradesh,27,Fatehpur,fatehpur,0,standard_district,149,1,21,0,149,0,149,xlsx
+2020,Uttar Pradesh,uttar_pradesh,28,Firozabad,firozabad,0,standard_district,47,2,2,97,144,0,144,xlsx
+2020,Uttar Pradesh,uttar_pradesh,29,GRP,grp,1,railway_police,0,0,0,1,1,0,1,xlsx
+2020,Uttar Pradesh,uttar_pradesh,30,Gautambudh Nagar,gautambudh_nagar,0,standard_district,60,1,8,0,60,0,60,xlsx
+2020,Uttar Pradesh,uttar_pradesh,31,Ghaziabad,ghaziabad,0,standard_district,58,1,3,0,58,0,58,xlsx
+2020,Uttar Pradesh,uttar_pradesh,32,Ghazipur,ghazipur,0,standard_district,252,4,5,0,252,0,252,xlsx
+2020,Uttar Pradesh,uttar_pradesh,33,Gonda,gonda,0,standard_district,282,4,4,0,282,0,282,xlsx
+2020,Uttar Pradesh,uttar_pradesh,34,Gorakhpur,gorakhpur,0,standard_district,316,4,10,0,316,0,316,xlsx
+2020,Uttar Pradesh,uttar_pradesh,35,Hamirpur,hamirpur,0,standard_district,142,1,7,0,142,0,142,xlsx
+2020,Uttar Pradesh,uttar_pradesh,36,Hapur,hapur,0,standard_district,44,0,1,0,44,0,44,xlsx
+2020,Uttar Pradesh,uttar_pradesh,37,Hardoi,hardoi,0,standard_district,197,4,0,0,197,0,197,xlsx
+2020,Uttar Pradesh,uttar_pradesh,38,Hathras,hathras,0,standard_district,66,5,7,0,66,0,66,xlsx
+2020,Uttar Pradesh,uttar_pradesh,39,Jalaun,jalaun,0,standard_district,135,6,3,0,135,0,135,xlsx
+2020,Uttar Pradesh,uttar_pradesh,40,Jaunpur,jaunpur,0,standard_district,253,0,4,0,253,0,253,xlsx
+2020,Uttar Pradesh,uttar_pradesh,41,Jhansi,jhansi,0,standard_district,181,3,17,15,196,0,196,xlsx
+2020,Uttar Pradesh,uttar_pradesh,42,Kannauj,kannauj,0,standard_district,95,1,3,0,95,0,95,xlsx
+2020,Uttar Pradesh,uttar_pradesh,43,Kanpur Dehat,kanpur_dehat,0,standard_district,36,4,5,136,172,0,172,xlsx
+2020,Uttar Pradesh,uttar_pradesh,44,Kanpur Nagar,kanpur_nagar,0,standard_district,55,11,38,184,239,0,239,xlsx
+2020,Uttar Pradesh,uttar_pradesh,45,Kasganj,kasganj,0,standard_district,119,2,6,0,119,0,119,xlsx
+2020,Uttar Pradesh,uttar_pradesh,46,Kaushambi,kaushambi,0,standard_district,154,3,6,0,154,0,154,xlsx
+2020,Uttar Pradesh,uttar_pradesh,47,Khiri,khiri,0,standard_district,70,6,10,209,279,0,279,xlsx
+2020,Uttar Pradesh,uttar_pradesh,48,Kushi Nagar,kushi_nagar,0,standard_district,222,2,4,0,222,0,222,xlsx
+2020,Uttar Pradesh,uttar_pradesh,49,Lalitpur,lalitpur,0,standard_district,106,1,0,0,106,0,106,xlsx
+2020,Uttar Pradesh,uttar_pradesh,50,Lucknow Commissionarate,lucknow_commissionarate,0,standard_district,281,4,19,14,295,0,295,xlsx
+2020,Uttar Pradesh,uttar_pradesh,51,Maharajganj,maharajganj,0,standard_district,127,2,2,0,127,0,127,xlsx
+2020,Uttar Pradesh,uttar_pradesh,52,Mahoba,mahoba,0,standard_district,103,0,8,0,103,0,103,xlsx
+2020,Uttar Pradesh,uttar_pradesh,53,Mainpuri,mainpuri,0,standard_district,154,1,9,0,154,0,154,xlsx
+2020,Uttar Pradesh,uttar_pradesh,54,Mathura,mathura,0,standard_district,187,3,9,0,187,0,187,xlsx
+2020,Uttar Pradesh,uttar_pradesh,55,Mau,mau,0,standard_district,127,2,4,1,128,0,128,xlsx
+2020,Uttar Pradesh,uttar_pradesh,56,Meerut,meerut,0,standard_district,133,6,8,0,133,0,133,xlsx
+2020,Uttar Pradesh,uttar_pradesh,57,Mirzapur,mirzapur,0,standard_district,113,1,3,0,113,0,113,xlsx
+2020,Uttar Pradesh,uttar_pradesh,58,Moradabad,moradabad,0,standard_district,82,4,2,0,82,0,82,xlsx
+2020,Uttar Pradesh,uttar_pradesh,59,Muzaffarnagar,muzaffarnagar,0,standard_district,9,2,4,50,59,0,59,xlsx
+2020,Uttar Pradesh,uttar_pradesh,60,Pilibhit,pilibhit,0,standard_district,131,0,6,0,131,0,131,xlsx
+2020,Uttar Pradesh,uttar_pradesh,61,Pratapgarh,pratapgarh,0,standard_district,540,6,14,0,540,0,540,xlsx
+2020,Uttar Pradesh,uttar_pradesh,62,Raibareilly,raibareilly,0,standard_district,44,4,23,112,156,0,156,xlsx
+2020,Uttar Pradesh,uttar_pradesh,63,Rampur,rampur,0,standard_district,64,4,5,0,64,0,64,xlsx
+2020,Uttar Pradesh,uttar_pradesh,64,Saharanpur,saharanpur,0,standard_district,118,6,8,0,118,0,118,xlsx
+2020,Uttar Pradesh,uttar_pradesh,65,Sambhal,sambhal,0,standard_district,55,2,0,0,55,0,55,xlsx
+2020,Uttar Pradesh,uttar_pradesh,66,Sant Kabirnagar,sant_kabirnagar,0,standard_district,142,1,2,0,142,0,142,xlsx
+2020,Uttar Pradesh,uttar_pradesh,67,Shahjahanpur,shahjahanpur,0,standard_district,18,1,8,153,171,0,171,xlsx
+2020,Uttar Pradesh,uttar_pradesh,68,Shamli,shamli,0,standard_district,17,0,2,0,17,0,17,xlsx
+2020,Uttar Pradesh,uttar_pradesh,69,Shrawasti,shrawasti,0,standard_district,20,1,1,69,89,0,89,xlsx
+2020,Uttar Pradesh,uttar_pradesh,70,Sidharthnagar,sidharthnagar,0,standard_district,116,0,10,0,116,0,116,xlsx
+2020,Uttar Pradesh,uttar_pradesh,71,Sitapur,sitapur,0,standard_district,45,4,18,314,359,0,359,xlsx
+2020,Uttar Pradesh,uttar_pradesh,72,Sonbhadra,sonbhadra,0,standard_district,23,4,10,105,128,0,128,xlsx
+2020,Uttar Pradesh,uttar_pradesh,73,Bhadohi,bhadohi,0,standard_district,6,0,3,112,118,0,118,xlsx
+2020,Uttar Pradesh,uttar_pradesh,74,Sultanpur,sultanpur,0,standard_district,391,2,23,0,391,0,391,xlsx
+2020,Uttar Pradesh,uttar_pradesh,75,Unnao,unnao,0,standard_district,375,5,12,0,375,0,375,xlsx
+2020,Uttar Pradesh,uttar_pradesh,76,Varanasi,varanasi,0,standard_district,188,3,6,55,243,0,243,xlsx
+2020,Uttar Pradesh,uttar_pradesh,77,Lucknow Grameen,lucknow_grameen,0,standard_district,94,0,1,44,138,0,138,xlsx
+2020,Uttarakhand,uttarakhand,1,Almora,almora,0,standard_district,2,0,1,0,2,0,2,xlsx
+2020,Uttarakhand,uttarakhand,2,Bageshwar,bageshwar,0,standard_district,0,0,0,3,3,0,3,xlsx
+2020,Uttarakhand,uttarakhand,3,Chamoli,chamoli,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Uttarakhand,uttarakhand,4,Champawat,champawat,0,standard_district,2,0,0,0,2,0,2,xlsx
+2020,Uttarakhand,uttarakhand,5,Dehradun,dehradun,0,standard_district,0,0,0,13,13,0,13,xlsx
+2020,Uttarakhand,uttarakhand,6,Haridwar,haridwar,0,standard_district,0,0,0,31,31,0,31,xlsx
+2020,Uttarakhand,uttarakhand,7,Nainital,nainital,0,standard_district,5,0,0,0,5,0,5,xlsx
+2020,Uttarakhand,uttarakhand,8,Pauri Garhwal,pauri_garhwal,0,standard_district,0,0,0,7,7,0,7,xlsx
+2020,Uttarakhand,uttarakhand,9,Pithoragarh,pithoragarh,0,standard_district,2,0,1,0,2,0,2,xlsx
+2020,Uttarakhand,uttarakhand,10,Rudra Prayag,rudra_prayag,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Uttarakhand,uttarakhand,11,Tehri Garhwal,tehri_garhwal,0,standard_district,5,0,0,0,5,0,5,xlsx
+2020,Uttarakhand,uttarakhand,12,Udhamsingh Nagar,udhamsingh_nagar,0,standard_district,17,1,3,0,17,0,17,xlsx
+2020,Uttarakhand,uttarakhand,13,Uttarkashi,uttarkashi,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Uttarakhand,uttarakhand,14,GRP,grp,1,railway_police,0,0,0,0,0,0,0,xlsx
+2020,West Bengal,west_bengal,1,Alipurduar,alipurduar,0,standard_district,0,0,0,1,1,0,1,xlsx
+2020,West Bengal,west_bengal,2,Asansol-Durgapur PC,asansol_durgapur_pc,0,urban_rural_or_commissionerate,13,0,0,1,14,0,14,xlsx
+2020,West Bengal,west_bengal,3,Bankura,bankura,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,West Bengal,west_bengal,4,Barrackpur PC,barrackpur_pc,0,urban_rural_or_commissionerate,6,0,0,3,9,0,9,xlsx
+2020,West Bengal,west_bengal,5,Bidhannagar PC,bidhannagar_pc,0,urban_rural_or_commissionerate,0,0,0,0,0,0,0,xlsx
+2020,West Bengal,west_bengal,6,Birbhum,birbhum,0,standard_district,1,0,0,0,1,0,1,xlsx
+2020,West Bengal,west_bengal,7,Coochbehar,coochbehar,0,standard_district,1,0,0,2,3,0,3,xlsx
+2020,West Bengal,west_bengal,8,Dakshin Dinajpur,dakshin_dinajpur,0,standard_district,2,0,0,0,2,0,2,xlsx
+2020,West Bengal,west_bengal,9,Darjeeling,darjeeling,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,West Bengal,west_bengal,10,Hooghly Rural Police,hooghly_rural_police,0,standard_district,1,0,0,0,1,0,1,xlsx
+2020,West Bengal,west_bengal,11,Howrah GRP,howrah_grp,1,railway_police,0,0,0,0,0,0,0,xlsx
+2020,West Bengal,west_bengal,12,Howrah PC,howrah_pc,0,urban_rural_or_commissionerate,7,0,0,4,11,0,11,xlsx
+2020,West Bengal,west_bengal,13,Howrah Rural,howrah_rural,0,urban_rural_or_commissionerate,2,0,0,0,2,0,2,xlsx
+2020,West Bengal,west_bengal,14,Jalpaiguri,jalpaiguri,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,West Bengal,west_bengal,15,Jhargram,jhargram,0,standard_district,1,0,0,0,1,0,1,xlsx
+2020,West Bengal,west_bengal,16,Kharagpur GRP,kharagpur_grp,1,railway_police,0,0,0,0,0,0,0,xlsx
+2020,West Bengal,west_bengal,17,Kolkata,kolkata,0,standard_district,10,0,0,8,18,0,18,xlsx
+2020,West Bengal,west_bengal,18,Malda,malda,0,standard_district,1,0,1,0,1,0,1,xlsx
+2020,West Bengal,west_bengal,19,Murshidabad Police District,murshidabad_police_district,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,West Bengal,west_bengal,20,Paschim Medinipur,paschim_medinipur,0,standard_district,15,0,0,0,15,0,15,xlsx
+2020,West Bengal,west_bengal,21,Purab Medinipur,purab_medinipur,0,standard_district,13,0,0,1,14,0,14,xlsx
+2020,West Bengal,west_bengal,22,Purulia,purulia,0,standard_district,0,0,0,1,1,0,1,xlsx
+2020,West Bengal,west_bengal,23,Sealdah GRP,sealdah_grp,1,railway_police,0,0,0,0,0,0,0,xlsx
+2020,West Bengal,west_bengal,24,Siliguri GRP,siliguri_grp,1,railway_police,0,0,0,0,0,0,0,xlsx
+2020,West Bengal,west_bengal,25,Siliguri PC,siliguri_pc,0,urban_rural_or_commissionerate,3,0,0,0,3,0,3,xlsx
+2020,West Bengal,west_bengal,26,Baruipur Police,baruipur_police,0,standard_district,2,0,0,0,2,0,2,xlsx
+2020,West Bengal,west_bengal,27,Chandannagar PC,chandannagar_pc,0,urban_rural_or_commissionerate,3,0,1,0,3,0,3,xlsx
+2020,West Bengal,west_bengal,28,Diamond Harbour Police,diamond_harbour_police,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,West Bengal,west_bengal,29,Kalimpong,kalimpong,0,standard_district,0,0,0,1,1,0,1,xlsx
+2020,West Bengal,west_bengal,30,Purba Bardhaman,purba_bardhaman,0,standard_district,4,0,0,0,4,0,4,xlsx
+2020,West Bengal,west_bengal,31,Sundarban Police,sundarban_police,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,West Bengal,west_bengal,32,Barasat,barasat,0,standard_district,1,0,0,1,2,0,2,xlsx
+2020,West Bengal,west_bengal,33,Basirhat,basirhat,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,West Bengal,west_bengal,34,Bangaon,bangaon,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,West Bengal,west_bengal,35,Islampur,islampur,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,West Bengal,west_bengal,36,Jangipur Police District,jangipur_police_district,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,West Bengal,west_bengal,37,Krishnagar,krishnagar,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,West Bengal,west_bengal,38,Raiganj,raiganj,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,West Bengal,west_bengal,39,Ranaghat,ranaghat,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,A&N Islands,a_n_islands,1,South Andaman,south_andaman,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,A&N Islands,a_n_islands,2,North & Middle Andaman,north_middle_andaman,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,A&N Islands,a_n_islands,3,Nicobar,nicobar,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Chandigarh,chandigarh,1,Chandigarh,chandigarh,0,standard_district,0,0,0,3,3,0,3,xlsx
+2020,D&N Haveli and Daman & Diu,d_n_haveli_and_daman_diu,1,D&N Haveli,d_n_haveli,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,D&N Haveli and Daman & Diu,d_n_haveli_and_daman_diu,2,Daman,daman,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,D&N Haveli and Daman & Diu,d_n_haveli_and_daman_diu,3,Diu,diu,0,standard_district,1,0,1,0,1,0,1,xlsx
+2020,Delhi,delhi,1,Central,central,0,standard_district,0,0,0,2,2,0,2,xlsx
+2020,Delhi,delhi,2,Crime Branch,crime_branch,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Delhi,delhi,3,East,east,0,standard_district,1,0,1,0,1,0,1,xlsx
+2020,Delhi,delhi,4,EOW,eow,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Delhi,delhi,5,IGI Airport,igi_airport,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Delhi,delhi,6,Metro,metro,1,railway_police,0,0,0,0,0,0,0,xlsx
+2020,Delhi,delhi,7,New Delhi,new_delhi,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Delhi,delhi,8,North,north,0,standard_district,4,0,2,3,7,0,7,xlsx
+2020,Delhi,delhi,9,North-East,north_east,0,standard_district,1,0,0,1,2,0,2,xlsx
+2020,Delhi,delhi,10,North-West,north_west,0,standard_district,4,0,0,3,7,0,7,xlsx
+2020,Delhi,delhi,11,Outer,outer,0,standard_district,0,0,0,6,6,0,6,xlsx
+2020,Delhi,delhi,12,RAILWAY,railway,1,railway_police,0,0,0,0,0,0,0,xlsx
+2020,Delhi,delhi,13,South,south,0,standard_district,0,0,0,6,6,0,6,xlsx
+2020,Delhi,delhi,14,South-East,south_east,0,standard_district,3,0,0,0,3,0,3,xlsx
+2020,Delhi,delhi,15,South-West,south_west,0,standard_district,0,0,0,1,1,0,1,xlsx
+2020,Delhi,delhi,16,Spl Cell,spl_cell,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Delhi,delhi,17,SPUWAC,spuwac,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Delhi,delhi,18,Vigilance,vigilance,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Delhi,delhi,19,West,west,0,standard_district,2,0,0,0,2,0,2,xlsx
+2020,Delhi,delhi,20,Rohini,rohini,0,standard_district,1,0,0,2,3,0,3,xlsx
+2020,Delhi,delhi,21,Shahdara,shahdara,0,standard_district,2,0,0,0,2,0,2,xlsx
+2020,Delhi,delhi,22,Dwarka,dwarka,0,standard_district,12,0,0,12,24,0,24,xlsx
+2020,Delhi,delhi,23,Outer North,outer_north,0,standard_district,1,0,0,2,3,0,3,xlsx
+2020,Jammu & Kashmir,jammu_kashmir,1,Anantnag,anantnag,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Jammu & Kashmir,jammu_kashmir,2,Awantipora,awantipora,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Jammu & Kashmir,jammu_kashmir,3,Bandipora,bandipora,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Jammu & Kashmir,jammu_kashmir,4,Baramulla,baramulla,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Jammu & Kashmir,jammu_kashmir,5,Budgam,budgam,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Jammu & Kashmir,jammu_kashmir,6,Crime Jammu,crime_jammu,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Jammu & Kashmir,jammu_kashmir,7,Crime Srinagar,crime_srinagar,1,special_unit,0,0,0,0,0,0,0,xlsx
+2020,Jammu & Kashmir,jammu_kashmir,8,Doda,doda,0,standard_district,2,0,0,0,2,0,2,xlsx
+2020,Jammu & Kashmir,jammu_kashmir,9,Ganderbal,ganderbal,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Jammu & Kashmir,jammu_kashmir,10,Handwara,handwara,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Jammu & Kashmir,jammu_kashmir,11,Jammu,jammu,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Jammu & Kashmir,jammu_kashmir,12,Kathua,kathua,0,standard_district,1,0,0,0,1,0,1,xlsx
+2020,Jammu & Kashmir,jammu_kashmir,13,Kishtwar,kishtwar,0,standard_district,1,0,0,0,1,0,1,xlsx
+2020,Jammu & Kashmir,jammu_kashmir,14,Kulgam,kulgam,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Jammu & Kashmir,jammu_kashmir,15,Kupwara,kupwara,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Jammu & Kashmir,jammu_kashmir,16,Poonch,poonch,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Jammu & Kashmir,jammu_kashmir,17,Pulwama,pulwama,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Jammu & Kashmir,jammu_kashmir,18,Railways Jammu,railways_jammu,1,railway_police,0,0,0,0,0,0,0,xlsx
+2020,Jammu & Kashmir,jammu_kashmir,19,Railways Kashmir,railways_kashmir,1,railway_police,0,0,0,0,0,0,0,xlsx
+2020,Jammu & Kashmir,jammu_kashmir,20,Railways Katra,railways_katra,1,railway_police,0,0,0,0,0,0,0,xlsx
+2020,Jammu & Kashmir,jammu_kashmir,21,Rajouri,rajouri,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Jammu & Kashmir,jammu_kashmir,22,Ramban,ramban,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Jammu & Kashmir,jammu_kashmir,23,Reasi,reasi,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Jammu & Kashmir,jammu_kashmir,24,Samba,samba,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Jammu & Kashmir,jammu_kashmir,25,Shopian,shopian,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Jammu & Kashmir,jammu_kashmir,26,Sopore,sopore,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Jammu & Kashmir,jammu_kashmir,27,Srinagar,srinagar,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Jammu & Kashmir,jammu_kashmir,28,Udhampur,udhampur,0,standard_district,0,0,0,0,0,3,3,xlsx
+2020,Ladakh,ladakh,1,Kargil,kargil,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Ladakh,ladakh,2,Leh,leh,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Lakshadweep,lakshadweep,1,Lakshadweep,lakshadweep,0,standard_district,0,0,0,0,0,0,0,xlsx
+2020,Puducherry,puducherry,1,All Districts,all_districts,1,aggregate_row,0,0,0,0,0,9,9,xlsx
+2020,Puducherry,puducherry,2,Karaikal,karaikal,0,standard_district,0,0,0,0,0,0,0,xlsx

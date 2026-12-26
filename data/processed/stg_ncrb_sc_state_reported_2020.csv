@@ -1,0 +1,37 @@
+year,state_ut,state_slug,reported_col3_poa_rw_ipc,reported_col4_murder,reported_col31_rape,reported_col43_poa_only,reported_col49_total_poa,reported_col50_pcr_act,reported_col51_total_sc_crimes
+2020,Andhra Pradesh,andhra_pradesh,1769,30,110,179,1948,2,1950
+2020,Arunachal Pradesh,arunachal_pradesh,0,0,0,0,0,0,0
+2020,Assam,assam,17,0,1,11,28,0,28
+2020,Bihar,bihar,7367,101,30,1,7368,0,7368
+2020,Chhattisgarh,chhattisgarh,316,8,113,0,316,0,316
+2020,Goa,goa,0,0,0,2,2,0,2
+2020,Gujarat,gujarat,1258,27,116,68,1326,0,1326
+2020,Haryana,haryana,1132,57,195,78,1210,0,1210
+2020,Himachal Pradesh,himachal_pradesh,40,1,14,207,247,4,251
+2020,Jharkhand,jharkhand,367,1,31,299,666,0,666
+2020,Karnataka,karnataka,1263,44,124,131,1394,4,1398
+2020,Kerala,kerala,776,6,140,70,846,0,846
+2020,Madhya Pradesh,madhya_pradesh,6899,93,509,0,6899,0,6899
+2020,Maharashtra,maharashtra,2359,61,351,210,2569,0,2569
+2020,Manipur,manipur,0,0,0,0,0,0,0
+2020,Meghalaya,meghalaya,0,0,0,0,0,0,0
+2020,Mizoram,mizoram,0,0,0,0,0,0,0
+2020,Nagaland,nagaland,0,0,0,0,0,0,0
+2020,Odisha,odisha,2046,28,182,0,2046,0,2046
+2020,Punjab,punjab,119,6,24,46,165,0,165
+2020,Rajasthan,rajasthan,6895,84,476,122,7017,0,7017
+2020,Sikkim,sikkim,0,0,0,0,0,0,0
+2020,Tamil Nadu,tamil_nadu,1237,65,116,36,1273,1,1274
+2020,Telangana,telangana,1842,28,225,117,1959,0,1959
+2020,Tripura,tripura,0,0,0,2,2,0,2
+2020,Uttar Pradesh,uttar_pradesh,10138,214,604,2576,12714,0,12714
+2020,Uttarakhand,uttarakhand,33,1,5,54,87,0,87
+2020,West Bengal,west_bengal,86,0,2,23,109,0,109
+2020,A&N Islands,a_n_islands,0,0,0,0,0,0,0
+2020,Chandigarh,chandigarh,0,0,0,3,3,0,3
+2020,D&N Haveli and Daman & Diu,d_n_haveli_and_daman_diu,1,0,1,0,1,0,1
+2020,Delhi,delhi,31,0,3,38,69,0,69
+2020,Jammu & Kashmir,jammu_kashmir,4,0,0,0,4,3,7
+2020,Ladakh,ladakh,0,0,0,0,0,0,0
+2020,Lakshadweep,lakshadweep,0,0,0,0,0,0,0
+2020,Puducherry,puducherry,0,0,0,0,0,9,9

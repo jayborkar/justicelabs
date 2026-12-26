@@ -1,0 +1,900 @@
+state_ut,state_slug,ncrb_district_name,ncrb_district_slug,unit_type,is_pseudo_district,lgd_state_code,lgd_district_code,lgd_district_name_official,mapping_status,notes
+A&N Islands,a_n_islands,Nicobar,nicobar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+A&N Islands,a_n_islands,North & Middle Andaman,north_middle_andaman,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+A&N Islands,a_n_islands,South Andaman,south_andaman,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Andhra Pradesh,andhra_pradesh,Anantapur,anantapur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Andhra Pradesh,andhra_pradesh,Chittoor,chittoor,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Andhra Pradesh,andhra_pradesh,Cuddapah,cuddapah,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Andhra Pradesh,andhra_pradesh,East Godavari,east_godavari,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Andhra Pradesh,andhra_pradesh,Guntakal Railway,guntakal_railway,railway_police,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Andhra Pradesh,andhra_pradesh,Guntur,guntur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Andhra Pradesh,andhra_pradesh,Guntur Urban,guntur_urban,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Andhra Pradesh,andhra_pradesh,Krishna,krishna,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Andhra Pradesh,andhra_pradesh,Kurnool,kurnool,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Andhra Pradesh,andhra_pradesh,Nellore,nellore,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Andhra Pradesh,andhra_pradesh,Prakasham,prakasham,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Andhra Pradesh,andhra_pradesh,Rajahmundry,rajahmundry,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Andhra Pradesh,andhra_pradesh,Srikakulam,srikakulam,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Andhra Pradesh,andhra_pradesh,Tirupathi Urban,tirupathi_urban,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Andhra Pradesh,andhra_pradesh,Vijayawada City,vijayawada_city,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Andhra Pradesh,andhra_pradesh,Vijayawada Railway,vijayawada_railway,railway_police,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Andhra Pradesh,andhra_pradesh,Visakha Rural,visakha_rural,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Andhra Pradesh,andhra_pradesh,Visakhapatnam,visakhapatnam,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Andhra Pradesh,andhra_pradesh,Vizianagaram,vizianagaram,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Andhra Pradesh,andhra_pradesh,West Godavari,west_godavari,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Arunachal Pradesh,arunachal_pradesh,Anjaw,anjaw,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Arunachal Pradesh,arunachal_pradesh,Changlang,changlang,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Arunachal Pradesh,arunachal_pradesh,Crime Branch,crime_branch,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Arunachal Pradesh,arunachal_pradesh,Dibang Valley,dibang_valley,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Arunachal Pradesh,arunachal_pradesh,Kameng East,kameng_east,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Arunachal Pradesh,arunachal_pradesh,Kameng West,kameng_west,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Arunachal Pradesh,arunachal_pradesh,Kamle,kamle,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Arunachal Pradesh,arunachal_pradesh,Kra Dadi,kra_dadi,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Arunachal Pradesh,arunachal_pradesh,Kurung Kumey,kurung_kumey,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Arunachal Pradesh,arunachal_pradesh,Leparada,leparada,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Arunachal Pradesh,arunachal_pradesh,Lohit,lohit,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Arunachal Pradesh,arunachal_pradesh,Longding,longding,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Arunachal Pradesh,arunachal_pradesh,Lower Dibang Valley,lower_dibang_valley,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Arunachal Pradesh,arunachal_pradesh,Lower Siang,lower_siang,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Arunachal Pradesh,arunachal_pradesh,Namsai,namsai,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Arunachal Pradesh,arunachal_pradesh,Pakkessang,pakkessang,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Arunachal Pradesh,arunachal_pradesh,Papum Pare City,papum_pare_city,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Arunachal Pradesh,arunachal_pradesh,Papum Pare Rural,papum_pare_rural,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Arunachal Pradesh,arunachal_pradesh,Shiyomi,shiyomi,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Arunachal Pradesh,arunachal_pradesh,Siang,siang,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Arunachal Pradesh,arunachal_pradesh,Siang East,siang_east,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Arunachal Pradesh,arunachal_pradesh,Siang Upper,siang_upper,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Arunachal Pradesh,arunachal_pradesh,Siang West,siang_west,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Arunachal Pradesh,arunachal_pradesh,Subansiri Lower,subansiri_lower,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Arunachal Pradesh,arunachal_pradesh,Subansiri Upper,subansiri_upper,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Arunachal Pradesh,arunachal_pradesh,Tawang,tawang,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Arunachal Pradesh,arunachal_pradesh,Tirap,tirap,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Assam,assam,Baksa,baksa,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Assam,assam,Barpeta,barpeta,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Assam,assam,BIEO,bieo,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Assam,assam,Biswanath,biswanath,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Assam,assam,Bongaigaon,bongaigaon,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Assam,assam,Cachar,cachar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Assam,assam,Charaideo,charaideo,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Assam,assam,Chirang,chirang,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Assam,assam,CID,cid,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Assam,assam,Darrang,darrang,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Assam,assam,Dhemaji,dhemaji,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Assam,assam,Dhubri,dhubri,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Assam,assam,Dibrugarh,dibrugarh,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Assam,assam,Dima Hasao,dima_hasao,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Assam,assam,Goalpara,goalpara,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Assam,assam,Golaghat,golaghat,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Assam,assam,GRP,grp,railway_police,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Assam,assam,Guwahati City,guwahati_city,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Assam,assam,Hailakandi,hailakandi,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Assam,assam,Hamren,hamren,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Assam,assam,Hojai,hojai,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Assam,assam,Jorhat,jorhat,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Assam,assam,Kamrup,kamrup,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Assam,assam,Karbi Anglong,karbi_anglong,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Assam,assam,Karimganj,karimganj,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Assam,assam,Kokrajhar,kokrajhar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Assam,assam,Lakhimpur,lakhimpur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Assam,assam,Majuli,majuli,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Assam,assam,Morigaon,morigaon,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Assam,assam,Nagaon,nagaon,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Assam,assam,Nalbari,nalbari,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Assam,assam,RPO,rpo,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Assam,assam,Sadia,sadia,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Assam,assam,Sibsagar,sibsagar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Assam,assam,Sonitpur,sonitpur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Assam,assam,SOU,sou,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Assam,assam,South Salmara,south_salmara,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Assam,assam,STF,stf,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Assam,assam,Tinsukia,tinsukia,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Assam,assam,Udalguri,udalguri,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Bihar,bihar,Anti Terrorist Squad,anti_terrorist_squad,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Bihar,bihar,Araria,araria,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Bihar,bihar,Arwal,arwal,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Bihar,bihar,Aurangabad,aurangabad,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Bihar,bihar,Bagaha,bagaha,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Bihar,bihar,Banka,banka,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Bihar,bihar,Begusarai,begusarai,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Bihar,bihar,Bettiah,bettiah,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Bihar,bihar,Bhabhua,bhabhua,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Bihar,bihar,Bhagalpur,bhagalpur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Bihar,bihar,Bhojpur,bhojpur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Bihar,bihar,Buxar,buxar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Bihar,bihar,Darbhanga,darbhanga,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Bihar,bihar,Economic Offences Unit,economic_offences_unit,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Bihar,bihar,Gaya,gaya,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Bihar,bihar,Gopalganj,gopalganj,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Bihar,bihar,Jamalpur Railway,jamalpur_railway,railway_police,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Bihar,bihar,Jamui,jamui,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Bihar,bihar,Jehanabad,jehanabad,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Bihar,bihar,Katihar,katihar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Bihar,bihar,Katihar Railway,katihar_railway,railway_police,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Bihar,bihar,Khagaria,khagaria,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Bihar,bihar,Kishanganj,kishanganj,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Bihar,bihar,Lakhisarai,lakhisarai,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Bihar,bihar,Madhepura,madhepura,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Bihar,bihar,Madhubani,madhubani,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Bihar,bihar,Motihari,motihari,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Bihar,bihar,Munger,munger,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Bihar,bihar,Muzaffarpur,muzaffarpur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Bihar,bihar,Muzaffarpur Railway,muzaffarpur_railway,railway_police,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Bihar,bihar,Nalanda,nalanda,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Bihar,bihar,Naugachia,naugachia,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Bihar,bihar,Nawadah,nawadah,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Bihar,bihar,Patna,patna,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Bihar,bihar,Patna Railway,patna_railway,railway_police,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Bihar,bihar,Purnea,purnea,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Bihar,bihar,Rohtas,rohtas,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Bihar,bihar,Saharsa,saharsa,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Bihar,bihar,Samastipur,samastipur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Bihar,bihar,Saran,saran,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Bihar,bihar,Sheikhpura,sheikhpura,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Bihar,bihar,Sheohar,sheohar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Bihar,bihar,Sitamarhi,sitamarhi,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Bihar,bihar,Siwan,siwan,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Bihar,bihar,Supaul,supaul,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Bihar,bihar,Vaishali,vaishali,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Chandigarh,chandigarh,Chandigarh,chandigarh,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Chhattisgarh,chhattisgarh,Balod,balod,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Chhattisgarh,chhattisgarh,Balodbazar,balodbazar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Chhattisgarh,chhattisgarh,Balrampur,balrampur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Chhattisgarh,chhattisgarh,Bemetra,bemetra,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Chhattisgarh,chhattisgarh,Bilaspur,bilaspur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Chhattisgarh,chhattisgarh,Bizapur,bizapur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Chhattisgarh,chhattisgarh,Dantewara,dantewara,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Chhattisgarh,chhattisgarh,Dhamtari,dhamtari,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Chhattisgarh,chhattisgarh,Durg,durg,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Chhattisgarh,chhattisgarh,Gariyaband,gariyaband,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Chhattisgarh,chhattisgarh,Gaurela-Pendra-Marwari,gaurela_pendra_marwari,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Chhattisgarh,chhattisgarh,GRP Raipur,grp_raipur,railway_police,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Chhattisgarh,chhattisgarh,Jagdalpur,jagdalpur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Chhattisgarh,chhattisgarh,Janjgir,janjgir,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Chhattisgarh,chhattisgarh,Jashpur,jashpur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Chhattisgarh,chhattisgarh,Kabirdham,kabirdham,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Chhattisgarh,chhattisgarh,Kanker,kanker,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Chhattisgarh,chhattisgarh,Kondagaon,kondagaon,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Chhattisgarh,chhattisgarh,Korba,korba,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Chhattisgarh,chhattisgarh,Koriya,koriya,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Chhattisgarh,chhattisgarh,Mahasamund,mahasamund,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Chhattisgarh,chhattisgarh,Mungali,mungali,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Chhattisgarh,chhattisgarh,Narayanpur,narayanpur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Chhattisgarh,chhattisgarh,Raigarh,raigarh,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Chhattisgarh,chhattisgarh,Raipur,raipur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Chhattisgarh,chhattisgarh,Rajnandgaon,rajnandgaon,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Chhattisgarh,chhattisgarh,Sarguja,sarguja,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Chhattisgarh,chhattisgarh,Sukma,sukma,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Chhattisgarh,chhattisgarh,Surajpur,surajpur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+D&N Haveli and Daman & Diu,d_n_haveli_and_daman_diu,D&N Haveli,d_n_haveli,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+D&N Haveli and Daman & Diu,d_n_haveli_and_daman_diu,Daman,daman,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+D&N Haveli and Daman & Diu,d_n_haveli_and_daman_diu,Diu,diu,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Delhi,delhi,Central,central,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Delhi,delhi,Crime Branch,crime_branch,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Delhi,delhi,Dwarka,dwarka,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Delhi,delhi,East,east,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Delhi,delhi,EOW,eow,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Delhi,delhi,IGI Airport,igi_airport,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Delhi,delhi,Metro,metro,railway_police,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Delhi,delhi,New Delhi,new_delhi,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Delhi,delhi,North,north,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Delhi,delhi,North-East,north_east,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Delhi,delhi,North-West,north_west,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Delhi,delhi,Outer,outer,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Delhi,delhi,Outer North,outer_north,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Delhi,delhi,RAILWAY,railway,railway_police,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Delhi,delhi,Rohini,rohini,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Delhi,delhi,Shahdara,shahdara,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Delhi,delhi,South,south,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Delhi,delhi,South-East,south_east,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Delhi,delhi,South-West,south_west,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Delhi,delhi,Spl Cell,spl_cell,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Delhi,delhi,SPUWAC,spuwac,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Delhi,delhi,Vigilance,vigilance,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Delhi,delhi,West,west,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Goa,goa,CID,cid,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Goa,goa,North Goa,north_goa,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Goa,goa,South Goa,south_goa,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Gujarat,gujarat,Ahmedabad City,ahmedabad_city,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Gujarat,gujarat,Ahmedabad Rural,ahmedabad_rural,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Gujarat,gujarat,Amreli,amreli,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Gujarat,gujarat,Anand,anand,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Gujarat,gujarat,Arvalli,arvalli,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Gujarat,gujarat,Banaskantha,banaskantha,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Gujarat,gujarat,Bharuch,bharuch,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Gujarat,gujarat,Bhavnagar,bhavnagar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Gujarat,gujarat,Botad,botad,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Gujarat,gujarat,Chhotaudepur,chhotaudepur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Gujarat,gujarat,CID Crime,cid_crime,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Gujarat,gujarat,Cyber Ahmedabad Range,cyber_ahmedabad_range,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Gujarat,gujarat,Cyber Bhavnagar Range,cyber_bhavnagar_range,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Gujarat,gujarat,Cyber Border Range,cyber_border_range,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Gujarat,gujarat,Cyber Gandhinagar Range,cyber_gandhinagar_range,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Gujarat,gujarat,Cyber Junagadh Range,cyber_junagadh_range,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Gujarat,gujarat,Cyber Panchmahal Range,cyber_panchmahal_range,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Gujarat,gujarat,Cyber Rajkot Range,cyber_rajkot_range,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Gujarat,gujarat,Cyber Surat Range,cyber_surat_range,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Gujarat,gujarat,Cyber Vadodara Range,cyber_vadodara_range,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Gujarat,gujarat,Dahod,dahod,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Gujarat,gujarat,Dang,dang,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Gujarat,gujarat,Devbhumi Dwarka,devbhumi_dwarka,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Gujarat,gujarat,Gandhinagar,gandhinagar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Gujarat,gujarat,Gir Somnath,gir_somnath,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Gujarat,gujarat,Jamnagar,jamnagar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Gujarat,gujarat,Junagadh,junagadh,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Gujarat,gujarat,Kachchh East(G),kachchh_east_g,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Gujarat,gujarat,Kachchh West(B),kachchh_west_b,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Gujarat,gujarat,Kheda,kheda,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Gujarat,gujarat,Mahisagar,mahisagar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Gujarat,gujarat,Mehsana,mehsana,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Gujarat,gujarat,Morbi,morbi,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Gujarat,gujarat,Narmada,narmada,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Gujarat,gujarat,Navsari,navsari,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Gujarat,gujarat,Panchmahal,panchmahal,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Gujarat,gujarat,Patan,patan,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Gujarat,gujarat,Porbandar,porbandar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Gujarat,gujarat,Rajkot City,rajkot_city,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Gujarat,gujarat,Rajkot Rural,rajkot_rural,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Gujarat,gujarat,Sabarkantha,sabarkantha,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Gujarat,gujarat,Surat City,surat_city,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Gujarat,gujarat,Surat Rural,surat_rural,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Gujarat,gujarat,Surendranagar,surendranagar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Gujarat,gujarat,Tapi,tapi,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Gujarat,gujarat,Vadodara City,vadodara_city,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Gujarat,gujarat,Vadodara Rural,vadodara_rural,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Gujarat,gujarat,Valsad,valsad,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Gujarat,gujarat,W.Rly Ahmedabad,w_rly_ahmedabad,railway_police,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Gujarat,gujarat,W.Rly Vadodara,w_rly_vadodara,railway_police,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Haryana,haryana,Ambala,ambala,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Haryana,haryana,Bhiwani,bhiwani,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Haryana,haryana,Charkhi Dadri,charkhi_dadri,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Haryana,haryana,Faridabad,faridabad,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Haryana,haryana,Fatehabad,fatehabad,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Haryana,haryana,GRP,grp,railway_police,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Haryana,haryana,Gurugram,gurugram,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Haryana,haryana,Hansi,hansi,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Haryana,haryana,Hissar,hissar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Haryana,haryana,Irrigation & Power,irrigation_power,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Haryana,haryana,Jhajjar,jhajjar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Haryana,haryana,Jind,jind,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Haryana,haryana,Kaithal,kaithal,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Haryana,haryana,Karnal,karnal,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Haryana,haryana,Kurukshetra,kurukshetra,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Haryana,haryana,Mahendergarh,mahendergarh,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Haryana,haryana,Nuh,nuh,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Haryana,haryana,Palwal,palwal,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Haryana,haryana,Panchkula,panchkula,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Haryana,haryana,Panipat,panipat,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Haryana,haryana,Rewari,rewari,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Haryana,haryana,Rohtak,rohtak,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Haryana,haryana,Sirsa,sirsa,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Haryana,haryana,Sonipat,sonipat,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Haryana,haryana,Yamunanagar,yamunanagar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Himachal Pradesh,himachal_pradesh,Baddi,baddi,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Himachal Pradesh,himachal_pradesh,Bilaspur,bilaspur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Himachal Pradesh,himachal_pradesh,Chamba,chamba,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Himachal Pradesh,himachal_pradesh,CID,cid,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Himachal Pradesh,himachal_pradesh,Cyber,cyber,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Himachal Pradesh,himachal_pradesh,GRP,grp,railway_police,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Himachal Pradesh,himachal_pradesh,Hamirpur,hamirpur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Himachal Pradesh,himachal_pradesh,Kangra,kangra,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Himachal Pradesh,himachal_pradesh,Kinnaur,kinnaur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Himachal Pradesh,himachal_pradesh,Kullu,kullu,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Himachal Pradesh,himachal_pradesh,Lahaul & Spiti,lahaul_spiti,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Himachal Pradesh,himachal_pradesh,Mandi,mandi,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Himachal Pradesh,himachal_pradesh,Shimla,shimla,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Himachal Pradesh,himachal_pradesh,Sirmaur,sirmaur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Himachal Pradesh,himachal_pradesh,Solan,solan,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Himachal Pradesh,himachal_pradesh,Una,una,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Jammu & Kashmir,jammu_kashmir,Anantnag,anantnag,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Jammu & Kashmir,jammu_kashmir,Awantipora,awantipora,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Jammu & Kashmir,jammu_kashmir,Bandipora,bandipora,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Jammu & Kashmir,jammu_kashmir,Baramulla,baramulla,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Jammu & Kashmir,jammu_kashmir,Budgam,budgam,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Jammu & Kashmir,jammu_kashmir,Crime Jammu,crime_jammu,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Jammu & Kashmir,jammu_kashmir,Crime Srinagar,crime_srinagar,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Jammu & Kashmir,jammu_kashmir,Doda,doda,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Jammu & Kashmir,jammu_kashmir,Ganderbal,ganderbal,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Jammu & Kashmir,jammu_kashmir,Handwara,handwara,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Jammu & Kashmir,jammu_kashmir,Jammu,jammu,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Jammu & Kashmir,jammu_kashmir,Kathua,kathua,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Jammu & Kashmir,jammu_kashmir,Kishtwar,kishtwar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Jammu & Kashmir,jammu_kashmir,Kulgam,kulgam,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Jammu & Kashmir,jammu_kashmir,Kupwara,kupwara,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Jammu & Kashmir,jammu_kashmir,Poonch,poonch,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Jammu & Kashmir,jammu_kashmir,Pulwama,pulwama,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Jammu & Kashmir,jammu_kashmir,Railways Jammu,railways_jammu,railway_police,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Jammu & Kashmir,jammu_kashmir,Railways Kashmir,railways_kashmir,railway_police,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Jammu & Kashmir,jammu_kashmir,Railways Katra,railways_katra,railway_police,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Jammu & Kashmir,jammu_kashmir,Rajouri,rajouri,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Jammu & Kashmir,jammu_kashmir,Ramban,ramban,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Jammu & Kashmir,jammu_kashmir,Reasi,reasi,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Jammu & Kashmir,jammu_kashmir,Samba,samba,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Jammu & Kashmir,jammu_kashmir,Shopian,shopian,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Jammu & Kashmir,jammu_kashmir,Sopore,sopore,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Jammu & Kashmir,jammu_kashmir,Srinagar,srinagar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Jammu & Kashmir,jammu_kashmir,Udhampur,udhampur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Jharkhand,jharkhand,Bokaro,bokaro,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Jharkhand,jharkhand,Chaibasa,chaibasa,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Jharkhand,jharkhand,Chatra,chatra,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Jharkhand,jharkhand,Deoghar,deoghar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Jharkhand,jharkhand,Dhanbad,dhanbad,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Jharkhand,jharkhand,Dhanbad Railway,dhanbad_railway,railway_police,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Jharkhand,jharkhand,Dumka,dumka,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Jharkhand,jharkhand,Garhwa,garhwa,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Jharkhand,jharkhand,Giridih,giridih,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Jharkhand,jharkhand,Godda,godda,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Jharkhand,jharkhand,Gumla,gumla,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Jharkhand,jharkhand,Hazaribagh,hazaribagh,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Jharkhand,jharkhand,Jamshedpur,jamshedpur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Jharkhand,jharkhand,Jamshedpur Railway,jamshedpur_railway,railway_police,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Jharkhand,jharkhand,Jamtara,jamtara,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Jharkhand,jharkhand,Khunti,khunti,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Jharkhand,jharkhand,Koderma,koderma,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Jharkhand,jharkhand,Latehar,latehar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Jharkhand,jharkhand,Lohardagga,lohardagga,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Jharkhand,jharkhand,Pakur,pakur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Jharkhand,jharkhand,Palamu,palamu,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Jharkhand,jharkhand,Ramgarh,ramgarh,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Jharkhand,jharkhand,Ranchi,ranchi,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Jharkhand,jharkhand,Sahebganj,sahebganj,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Jharkhand,jharkhand,Saraikela,saraikela,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Jharkhand,jharkhand,Simdega,simdega,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Karnataka,karnataka,Bagalkot,bagalkot,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Karnataka,karnataka,Ballari,ballari,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Karnataka,karnataka,Belagavi City,belagavi_city,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Karnataka,karnataka,Belagavi District,belagavi_district,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Karnataka,karnataka,Bengaluru City,bengaluru_city,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Karnataka,karnataka,Bengaluru District,bengaluru_district,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Karnataka,karnataka,Bidar,bidar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Karnataka,karnataka,Chamarajnagar,chamarajnagar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Karnataka,karnataka,Chikkaballapura,chikkaballapura,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Karnataka,karnataka,Chikkamagaluru,chikkamagaluru,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Karnataka,karnataka,Chitradurga,chitradurga,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Karnataka,karnataka,Dakshina Kannada,dakshina_kannada,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Karnataka,karnataka,Davanagere,davanagere,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Karnataka,karnataka,Dharwad,dharwad,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Karnataka,karnataka,Gadag,gadag,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Karnataka,karnataka,Hassan,hassan,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Karnataka,karnataka,Haveri,haveri,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Karnataka,karnataka,Hubballi Dharwad City,hubballi_dharwad_city,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Karnataka,karnataka,K.G.F.,k_g_f,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Karnataka,karnataka,K.Railways,k_railways,railway_police,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Karnataka,karnataka,Kalaburgi,kalaburgi,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Karnataka,karnataka,Kalaburgi City,kalaburgi_city,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Karnataka,karnataka,Kodagu,kodagu,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Karnataka,karnataka,Kolar,kolar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Karnataka,karnataka,Koppal,koppal,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Karnataka,karnataka,Mandya,mandya,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Karnataka,karnataka,Mangaluru City,mangaluru_city,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Karnataka,karnataka,Mysuru City,mysuru_city,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Karnataka,karnataka,Mysuru District,mysuru_district,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Karnataka,karnataka,Raichur,raichur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Karnataka,karnataka,Ramanagara,ramanagara,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Karnataka,karnataka,Shimoga,shimoga,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Karnataka,karnataka,Tumakuru,tumakuru,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Karnataka,karnataka,Udupi,udupi,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Karnataka,karnataka,Uttara Kannada,uttara_kannada,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Karnataka,karnataka,Vijayapura,vijayapura,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Karnataka,karnataka,Yadgiri,yadgiri,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Kerala,kerala,Alapuzha,alapuzha,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Kerala,kerala,Crime Branch,crime_branch,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Kerala,kerala,Ernakulam Commr.,ernakulam_commr,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Kerala,kerala,Ernakulam Rural,ernakulam_rural,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Kerala,kerala,Idukki,idukki,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Kerala,kerala,Kannur,kannur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Kerala,kerala,Kasargod,kasargod,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Kerala,kerala,Kollam Commr.,kollam_commr,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Kerala,kerala,Kollam Rural,kollam_rural,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Kerala,kerala,Kottayam,kottayam,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Kerala,kerala,Kozhikode Commr.,kozhikode_commr,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Kerala,kerala,Kozhikode Rural,kozhikode_rural,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Kerala,kerala,Malappuram,malappuram,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Kerala,kerala,Palakkad,palakkad,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Kerala,kerala,Pathanamthitta,pathanamthitta,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Kerala,kerala,Railways,railways,railway_police,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Kerala,kerala,Thrissur Commr.,thrissur_commr,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Kerala,kerala,Thrissur Rural,thrissur_rural,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Kerala,kerala,Trivandrum Commr.,trivandrum_commr,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Kerala,kerala,Trivandrum Rural,trivandrum_rural,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Kerala,kerala,Wayanadu,wayanadu,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Ladakh,ladakh,Kargil,kargil,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Ladakh,ladakh,Leh,leh,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Lakshadweep,lakshadweep,Lakshadweep,lakshadweep,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Agar,agar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Alirajpur,alirajpur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Anuppur,anuppur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Ashok Nagar,ashok_nagar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Balaghat,balaghat,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Barwani,barwani,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Betul,betul,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Bhind,bhind,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Bhopal,bhopal,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Bhopal Railway,bhopal_railway,railway_police,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Madhya Pradesh,madhya_pradesh,Burhanpur,burhanpur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Chhatarpur,chhatarpur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Chhindwara,chhindwara,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Cyber Crime Cell,cyber_crime_cell,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Madhya Pradesh,madhya_pradesh,Damoh,damoh,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Datia,datia,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Dewas,dewas,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Dhar,dhar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Dindori,dindori,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Guna,guna,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Gwalior,gwalior,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Harda,harda,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Hoshangabad,hoshangabad,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Indore,indore,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Indore Railway,indore_railway,railway_police,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Madhya Pradesh,madhya_pradesh,Jabalpur,jabalpur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Jabalpur Railway,jabalpur_railway,railway_police,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Madhya Pradesh,madhya_pradesh,Jhabua,jhabua,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Katni,katni,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Khandwa,khandwa,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Khargone,khargone,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Mandla,mandla,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Mandsaur,mandsaur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Morena,morena,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Narsinghpur,narsinghpur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Neemuch,neemuch,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Niwari,niwari,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Panna,panna,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Raisen,raisen,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Rajgarh,rajgarh,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Ratlam,ratlam,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Rewa,rewa,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Sagar,sagar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Satna,satna,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Sehore,sehore,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Seoni,seoni,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Shahdol,shahdol,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Shajapur,shajapur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Sheopur,sheopur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Shivpuri,shivpuri,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Sidhi,sidhi,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Singrauli,singrauli,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Tikamgarh,tikamgarh,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Ujjain,ujjain,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Umaria,umaria,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Madhya Pradesh,madhya_pradesh,Vidisha,vidisha,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Maharashtra,maharashtra,Ahmednagar,ahmednagar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Maharashtra,maharashtra,Akola,akola,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Maharashtra,maharashtra,Amravati Commr.,amravati_commr,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Maharashtra,maharashtra,Amravati Rural,amravati_rural,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Maharashtra,maharashtra,Aurangabad Commr.,aurangabad_commr,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Maharashtra,maharashtra,Aurangabad Railway,aurangabad_railway,railway_police,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Maharashtra,maharashtra,Aurangabad Rural,aurangabad_rural,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Maharashtra,maharashtra,Beed,beed,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Maharashtra,maharashtra,Bhandara,bhandara,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Maharashtra,maharashtra,Buldhana,buldhana,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Maharashtra,maharashtra,Chandrapur,chandrapur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Maharashtra,maharashtra,Dhule,dhule,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Maharashtra,maharashtra,Gadchiroli,gadchiroli,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Maharashtra,maharashtra,Gondia,gondia,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Maharashtra,maharashtra,Hingoli,hingoli,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Maharashtra,maharashtra,Jalgaon,jalgaon,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Maharashtra,maharashtra,Jalna,jalna,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Maharashtra,maharashtra,Kolhapur,kolhapur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Maharashtra,maharashtra,Latur,latur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Maharashtra,maharashtra,Mira Bhayandar Vasai Virar Commr.,mira_bhayandar_vasai_virar_commr,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Maharashtra,maharashtra,Mumbai Commr.,mumbai_commr,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Maharashtra,maharashtra,Mumbai Railway,mumbai_railway,railway_police,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Maharashtra,maharashtra,Nagpur Commr.,nagpur_commr,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Maharashtra,maharashtra,Nagpur Railway,nagpur_railway,railway_police,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Maharashtra,maharashtra,Nagpur Rural,nagpur_rural,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Maharashtra,maharashtra,Nanded,nanded,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Maharashtra,maharashtra,Nandurbar,nandurbar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Maharashtra,maharashtra,Nasik Commr.,nasik_commr,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Maharashtra,maharashtra,Nasik Rural,nasik_rural,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Maharashtra,maharashtra,Navi Mumbai,navi_mumbai,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Maharashtra,maharashtra,Osmanabad,osmanabad,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Maharashtra,maharashtra,Palghar,palghar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Maharashtra,maharashtra,Parbhani,parbhani,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Maharashtra,maharashtra,Pimpri Chinchwad City,pimpri_chinchwad_city,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Maharashtra,maharashtra,Pune Commr.,pune_commr,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Maharashtra,maharashtra,Pune Railway,pune_railway,railway_police,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Maharashtra,maharashtra,Pune Rural,pune_rural,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Maharashtra,maharashtra,Raigad,raigad,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Maharashtra,maharashtra,Ratnagiri,ratnagiri,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Maharashtra,maharashtra,Sangli,sangli,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Maharashtra,maharashtra,Satara,satara,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Maharashtra,maharashtra,Sindhudurg,sindhudurg,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Maharashtra,maharashtra,Solapur Commr.,solapur_commr,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Maharashtra,maharashtra,Solapur Rural,solapur_rural,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Maharashtra,maharashtra,Thane Commr.,thane_commr,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Maharashtra,maharashtra,Thane Rural,thane_rural,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Maharashtra,maharashtra,Wardha,wardha,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Maharashtra,maharashtra,Washim,washim,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Maharashtra,maharashtra,Yavatmal,yavatmal,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Manipur,manipur,Bishnupur,bishnupur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Manipur,manipur,Chandel,chandel,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Manipur,manipur,Churachandpur,churachandpur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Manipur,manipur,CID,cid,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Manipur,manipur,Imphal East,imphal_east,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Manipur,manipur,Imphal West,imphal_west,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Manipur,manipur,Jiribam,jiribam,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Manipur,manipur,Kakching,kakching,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Manipur,manipur,Kamjong,kamjong,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Manipur,manipur,Kangpokpi,kangpokpi,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Manipur,manipur,Narcotic,narcotic,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Manipur,manipur,Noney,noney,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Manipur,manipur,Pherzawl,pherzawl,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Manipur,manipur,Senapati,senapati,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Manipur,manipur,Tamenglong,tamenglong,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Manipur,manipur,Tengnoupal,tengnoupal,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Manipur,manipur,Thoubal,thoubal,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Manipur,manipur,Ukhrul,ukhrul,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Meghalaya,meghalaya,Cyber Cell,cyber_cell,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Meghalaya,meghalaya,Garo Hills East,garo_hills_east,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Meghalaya,meghalaya,Garo Hills North,garo_hills_north,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Meghalaya,meghalaya,Garo Hills South,garo_hills_south,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Meghalaya,meghalaya,Garo Hills South West,garo_hills_south_west,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Meghalaya,meghalaya,Garo Hills West,garo_hills_west,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Meghalaya,meghalaya,Jaintia Hills East,jaintia_hills_east,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Meghalaya,meghalaya,Jaintia Hills West,jaintia_hills_west,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Meghalaya,meghalaya,Khasi Hills East,khasi_hills_east,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Meghalaya,meghalaya,Khasi Hills South West,khasi_hills_south_west,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Meghalaya,meghalaya,Khasi Hills West,khasi_hills_west,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Meghalaya,meghalaya,Ri-Bhoi,ri_bhoi,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Mizoram,mizoram,Aizawl,aizawl,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Mizoram,mizoram,Champhai,champhai,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Mizoram,mizoram,Cyber,cyber,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Mizoram,mizoram,Hnahthial,hnahthial,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Mizoram,mizoram,Khawzawl,khawzawl,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Mizoram,mizoram,Kolasib,kolasib,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Mizoram,mizoram,Lawngtlai,lawngtlai,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Mizoram,mizoram,Lunglei,lunglei,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Mizoram,mizoram,Mamit,mamit,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Mizoram,mizoram,Saiha,saiha,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Mizoram,mizoram,Saitual,saitual,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Mizoram,mizoram,Serchhip,serchhip,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Mizoram,mizoram,Spl Narcotic,spl_narcotic,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Nagaland,nagaland,Dimapur,dimapur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Nagaland,nagaland,Kiphire,kiphire,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Nagaland,nagaland,Kohima,kohima,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Nagaland,nagaland,Longleng,longleng,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Nagaland,nagaland,Mokokchung,mokokchung,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Nagaland,nagaland,Mon,mon,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Nagaland,nagaland,Peren,peren,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Nagaland,nagaland,Phek,phek,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Nagaland,nagaland,Tuensang,tuensang,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Nagaland,nagaland,Wokha,wokha,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Nagaland,nagaland,Zunheboto,zunheboto,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Odisha,odisha,Angul,angul,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Odisha,odisha,Balasore,balasore,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Odisha,odisha,Baragarh,baragarh,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Odisha,odisha,Berhampur,berhampur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Odisha,odisha,Bhadrak,bhadrak,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Odisha,odisha,Bolangir,bolangir,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Odisha,odisha,Boudh,boudh,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Odisha,odisha,CID CB,cid_cb,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Odisha,odisha,Cuttack,cuttack,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Odisha,odisha,DCP BBSR,dcp_bbsr,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Odisha,odisha,DCP CTC,dcp_ctc,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Odisha,odisha,Deogarh,deogarh,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Odisha,odisha,Dhenkanal,dhenkanal,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Odisha,odisha,Gajapati,gajapati,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Odisha,odisha,Ganjam,ganjam,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Odisha,odisha,Jagatsinghpur,jagatsinghpur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Odisha,odisha,Jajpur,jajpur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Odisha,odisha,Jharsuguda,jharsuguda,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Odisha,odisha,Kalahandi,kalahandi,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Odisha,odisha,Kandhamal,kandhamal,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Odisha,odisha,Kendrapara,kendrapara,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Odisha,odisha,Keonjhar,keonjhar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Odisha,odisha,Khurda,khurda,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Odisha,odisha,Koraput,koraput,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Odisha,odisha,Malkangiri,malkangiri,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Odisha,odisha,Mayurbhanj,mayurbhanj,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Odisha,odisha,Nabarangpur,nabarangpur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Odisha,odisha,Nayagarh,nayagarh,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Odisha,odisha,Nuapada,nuapada,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Odisha,odisha,Puri,puri,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Odisha,odisha,Rayagada,rayagada,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Odisha,odisha,Rourkela,rourkela,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Odisha,odisha,Sambalpur,sambalpur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Odisha,odisha,Sonepur,sonepur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Odisha,odisha,SRP(Cuttack),srp_cuttack,railway_police,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Odisha,odisha,SRP(Rourkela),srp_rourkela,railway_police,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Odisha,odisha,Sundargarh,sundargarh,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Puducherry,puducherry,All Districts,all_districts,aggregate_row,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Puducherry,puducherry,Karaikal,karaikal,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Punjab,punjab,Amritsar Rural,amritsar_rural,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Punjab,punjab,Barnala,barnala,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Punjab,punjab,Batala,batala,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Punjab,punjab,Bathinda,bathinda,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Punjab,punjab,Bureau of Investigation,bureau_of_investigation,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Punjab,punjab,CP Amritsar,cp_amritsar,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Punjab,punjab,CP Jalandhar,cp_jalandhar,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Punjab,punjab,CP Ludhiana,cp_ludhiana,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Punjab,punjab,Faridkot,faridkot,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Punjab,punjab,Fatehgarh Sahib,fatehgarh_sahib,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Punjab,punjab,Fazilka,fazilka,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Punjab,punjab,Ferozepur,ferozepur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Punjab,punjab,GRP,grp,railway_police,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Punjab,punjab,Gurdaspur,gurdaspur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Punjab,punjab,Hoshiarpur,hoshiarpur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Punjab,punjab,Intelligence Wing,intelligence_wing,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Punjab,punjab,Jalandhar Rural,jalandhar_rural,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Punjab,punjab,Kapurthala,kapurthala,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Punjab,punjab,Khanna,khanna,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Punjab,punjab,Ludhiana Rural,ludhiana_rural,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Punjab,punjab,Mansa,mansa,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Punjab,punjab,Moga,moga,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Punjab,punjab,Muktsar,muktsar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Punjab,punjab,NRI Wing,nri_wing,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Punjab,punjab,Pathankot,pathankot,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Punjab,punjab,Patiala,patiala,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Punjab,punjab,Ropar,ropar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Punjab,punjab,Sangrur,sangrur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Punjab,punjab,SAS Nagar,sas_nagar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Punjab,punjab,SBS Nagar,sbs_nagar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Punjab,punjab,Special Task Force,special_task_force,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Punjab,punjab,Tarn Taran,tarn_taran,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Rajasthan,rajasthan,Ajmer,ajmer,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Rajasthan,rajasthan,Alwar,alwar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Rajasthan,rajasthan,Banswara,banswara,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Rajasthan,rajasthan,Baran,baran,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Rajasthan,rajasthan,Barmer,barmer,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Rajasthan,rajasthan,Bharatpur,bharatpur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Rajasthan,rajasthan,Bhilwara,bhilwara,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Rajasthan,rajasthan,Bhiwadi,bhiwadi,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Rajasthan,rajasthan,Bikaner,bikaner,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Rajasthan,rajasthan,Bundi,bundi,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Rajasthan,rajasthan,Chittorgarh,chittorgarh,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Rajasthan,rajasthan,Churu,churu,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Rajasthan,rajasthan,Dausa,dausa,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Rajasthan,rajasthan,Dholpur,dholpur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Rajasthan,rajasthan,Dungarpur,dungarpur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Rajasthan,rajasthan,Ganganagar,ganganagar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Rajasthan,rajasthan,GRP Ajmer,grp_ajmer,railway_police,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Rajasthan,rajasthan,GRP Jodhpur,grp_jodhpur,railway_police,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Rajasthan,rajasthan,Hanumangarh,hanumangarh,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Rajasthan,rajasthan,Jaipur Crime,jaipur_crime,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Rajasthan,rajasthan,Jaipur East,jaipur_east,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Rajasthan,rajasthan,Jaipur Metro,jaipur_metro,railway_police,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Rajasthan,rajasthan,Jaipur North,jaipur_north,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Rajasthan,rajasthan,Jaipur Rural,jaipur_rural,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Rajasthan,rajasthan,Jaipur South,jaipur_south,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Rajasthan,rajasthan,Jaipur West,jaipur_west,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Rajasthan,rajasthan,Jaisalmer,jaisalmer,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Rajasthan,rajasthan,Jalore,jalore,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Rajasthan,rajasthan,Jhalawar,jhalawar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Rajasthan,rajasthan,Jhunjhunu,jhunjhunu,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Rajasthan,rajasthan,Jodhpur East,jodhpur_east,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Rajasthan,rajasthan,Jodhpur Rural,jodhpur_rural,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Rajasthan,rajasthan,Jodhpur West,jodhpur_west,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Rajasthan,rajasthan,Karauli,karauli,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Rajasthan,rajasthan,Kota City,kota_city,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Rajasthan,rajasthan,Kota Rural,kota_rural,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Rajasthan,rajasthan,Nagaur,nagaur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Rajasthan,rajasthan,Pali,pali,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Rajasthan,rajasthan,Pratapgarh,pratapgarh,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Rajasthan,rajasthan,Rajsamand,rajsamand,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Rajasthan,rajasthan,Sawai Madhopur,sawai_madhopur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Rajasthan,rajasthan,SCRB,scrb,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Rajasthan,rajasthan,Sikar,sikar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Rajasthan,rajasthan,Sirohi,sirohi,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Rajasthan,rajasthan,SOG,sog,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Rajasthan,rajasthan,SSB,ssb,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Rajasthan,rajasthan,Tonk,tonk,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Rajasthan,rajasthan,Udaipur,udaipur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Sikkim,sikkim,East,east,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Sikkim,sikkim,North,north,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Sikkim,sikkim,South,south,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Sikkim,sikkim,West,west,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tamil Nadu,tamil_nadu,Ariyalur,ariyalur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tamil Nadu,tamil_nadu,Chengalpattu,chengalpattu,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tamil Nadu,tamil_nadu,Chennai,chennai,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tamil Nadu,tamil_nadu,Coimbatore,coimbatore,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tamil Nadu,tamil_nadu,Coimbatore City,coimbatore_city,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tamil Nadu,tamil_nadu,Cuddalore,cuddalore,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tamil Nadu,tamil_nadu,Cyber Cell,cyber_cell,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Tamil Nadu,tamil_nadu,Dharmapuri,dharmapuri,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tamil Nadu,tamil_nadu,Dindigul,dindigul,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tamil Nadu,tamil_nadu,Erode,erode,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tamil Nadu,tamil_nadu,Kallakurichi,kallakurichi,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tamil Nadu,tamil_nadu,Kanchipuram,kanchipuram,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tamil Nadu,tamil_nadu,Kanyakumari,kanyakumari,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tamil Nadu,tamil_nadu,Karur,karur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tamil Nadu,tamil_nadu,Krishnagiri,krishnagiri,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tamil Nadu,tamil_nadu,Madurai,madurai,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tamil Nadu,tamil_nadu,Madurai City,madurai_city,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tamil Nadu,tamil_nadu,Nagapattinam,nagapattinam,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tamil Nadu,tamil_nadu,Namakkal,namakkal,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tamil Nadu,tamil_nadu,Nilgiris,nilgiris,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tamil Nadu,tamil_nadu,Other Units,other_units,special_unit,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Tamil Nadu,tamil_nadu,Perambalur,perambalur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tamil Nadu,tamil_nadu,Pudukottai,pudukottai,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tamil Nadu,tamil_nadu,Railway Chennai,railway_chennai,railway_police,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Tamil Nadu,tamil_nadu,Railway Trichy,railway_trichy,railway_police,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Tamil Nadu,tamil_nadu,Ramnathapuram,ramnathapuram,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tamil Nadu,tamil_nadu,Ranipet,ranipet,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tamil Nadu,tamil_nadu,Salem,salem,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tamil Nadu,tamil_nadu,Salem City,salem_city,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tamil Nadu,tamil_nadu,Sivagangai,sivagangai,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tamil Nadu,tamil_nadu,Tenkasi,tenkasi,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tamil Nadu,tamil_nadu,Thanjavur,thanjavur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tamil Nadu,tamil_nadu,Theni,theni,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tamil Nadu,tamil_nadu,Thirunelveli,thirunelveli,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tamil Nadu,tamil_nadu,Thirunelveli City,thirunelveli_city,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tamil Nadu,tamil_nadu,Thiruvallur,thiruvallur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tamil Nadu,tamil_nadu,Thiruvannamalai,thiruvannamalai,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tamil Nadu,tamil_nadu,Thiruvarur,thiruvarur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tamil Nadu,tamil_nadu,Thoothukudi,thoothukudi,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tamil Nadu,tamil_nadu,Tiruppattur,tiruppattur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tamil Nadu,tamil_nadu,Tiruppur,tiruppur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tamil Nadu,tamil_nadu,Tiruppur City,tiruppur_city,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tamil Nadu,tamil_nadu,Trichy,trichy,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tamil Nadu,tamil_nadu,Trichy City,trichy_city,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tamil Nadu,tamil_nadu,Vellore,vellore,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tamil Nadu,tamil_nadu,Villupuram,villupuram,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tamil Nadu,tamil_nadu,Virudhunagar,virudhunagar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Telangana,telangana,Adilabad,adilabad,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Telangana,telangana,Bhadradri Kothagudem,bhadradri_kothagudem,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Telangana,telangana,Cyberabad Commissionerate,cyberabad_commissionerate,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Telangana,telangana,Hyderabad Commissionerate,hyderabad_commissionerate,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Telangana,telangana,Jagityal,jagityal,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Telangana,telangana,Jayashankar Bhupalpalli,jayashankar_bhupalpalli,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Telangana,telangana,Jogulamba Gadwal,jogulamba_gadwal,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Telangana,telangana,Kamareddy,kamareddy,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Telangana,telangana,Karimnagar Commissionerate,karimnagar_commissionerate,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Telangana,telangana,Khammam Commissionerate,khammam_commissionerate,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Telangana,telangana,Kumaram Bheem Asifabad,kumaram_bheem_asifabad,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Telangana,telangana,Mahabubabad,mahabubabad,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Telangana,telangana,Mahabubnagar,mahabubnagar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Telangana,telangana,Medak,medak,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Telangana,telangana,Mulug,mulug,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Telangana,telangana,Nagarkurnool,nagarkurnool,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Telangana,telangana,Nalgonda,nalgonda,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Telangana,telangana,Narayanpet,narayanpet,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Telangana,telangana,Nirmal,nirmal,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Telangana,telangana,Nizamabad Commissionerate,nizamabad_commissionerate,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Telangana,telangana,Rachakonda Commissionerate,rachakonda_commissionerate,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Telangana,telangana,Railway Police Secunderabad,railway_police_secunderabad,railway_police,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Telangana,telangana,Rajanna Siricilla,rajanna_siricilla,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Telangana,telangana,Ramagundam Commissionerate,ramagundam_commissionerate,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Telangana,telangana,Sangareddy,sangareddy,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Telangana,telangana,Siddipet Commissionerate,siddipet_commissionerate,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Telangana,telangana,Suryapet,suryapet,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Telangana,telangana,Vikarabad,vikarabad,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Telangana,telangana,Wanaparthy,wanaparthy,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Telangana,telangana,Warangal Commissionerate,warangal_commissionerate,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tripura,tripura,Dhalai,dhalai,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tripura,tripura,Gomati,gomati,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tripura,tripura,GRP,grp,railway_police,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Tripura,tripura,Kowai,kowai,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tripura,tripura,North,north,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tripura,tripura,Sipahijala,sipahijala,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tripura,tripura,South,south,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tripura,tripura,Unakoti,unakoti,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Tripura,tripura,West,west,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Agra,agra,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Aligarh,aligarh,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Ambedkar Nagar,ambedkar_nagar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Amethi,amethi,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Amroha,amroha,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Auraiya,auraiya,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Ayodhya,ayodhya,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Azamgarh,azamgarh,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Badaun,badaun,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Baghpat,baghpat,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Bahraich,bahraich,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Ballia,ballia,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Balrampur,balrampur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Banda,banda,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Barabanki,barabanki,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Bareilly,bareilly,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Basti,basti,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Bhadohi,bhadohi,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Bijnor,bijnor,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Bulandshahar,bulandshahar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Chandoli,chandoli,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Chitrakoot,chitrakoot,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Deoria,deoria,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Etah,etah,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Etawah,etawah,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Fatehgarh,fatehgarh,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Fatehpur,fatehpur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Firozabad,firozabad,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Gautambudh Nagar,gautambudh_nagar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Ghaziabad,ghaziabad,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Ghazipur,ghazipur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Gonda,gonda,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Gorakhpur,gorakhpur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,GRP,grp,railway_police,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Uttar Pradesh,uttar_pradesh,Hamirpur,hamirpur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Hapur,hapur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Hardoi,hardoi,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Hathras,hathras,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Jalaun,jalaun,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Jaunpur,jaunpur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Jhansi,jhansi,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Kannauj,kannauj,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Kanpur Dehat,kanpur_dehat,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Kanpur Nagar,kanpur_nagar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Kasganj,kasganj,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Kaushambi,kaushambi,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Khiri,khiri,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Kushi Nagar,kushi_nagar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Lalitpur,lalitpur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Lucknow Commissionarate,lucknow_commissionarate,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Lucknow Grameen,lucknow_grameen,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Maharajganj,maharajganj,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Mahoba,mahoba,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Mainpuri,mainpuri,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Mathura,mathura,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Mau,mau,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Meerut,meerut,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Mirzapur,mirzapur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Moradabad,moradabad,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Muzaffarnagar,muzaffarnagar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Pilibhit,pilibhit,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Pratapgarh,pratapgarh,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Prayagraj,prayagraj,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Raibareilly,raibareilly,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Rampur,rampur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Saharanpur,saharanpur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Sambhal,sambhal,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Sant Kabirnagar,sant_kabirnagar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Shahjahanpur,shahjahanpur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Shamli,shamli,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Shrawasti,shrawasti,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Sidharthnagar,sidharthnagar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Sitapur,sitapur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Sonbhadra,sonbhadra,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Sultanpur,sultanpur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Unnao,unnao,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttar Pradesh,uttar_pradesh,Varanasi,varanasi,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttarakhand,uttarakhand,Almora,almora,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttarakhand,uttarakhand,Bageshwar,bageshwar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttarakhand,uttarakhand,Chamoli,chamoli,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttarakhand,uttarakhand,Champawat,champawat,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttarakhand,uttarakhand,Dehradun,dehradun,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttarakhand,uttarakhand,GRP,grp,railway_police,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+Uttarakhand,uttarakhand,Haridwar,haridwar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttarakhand,uttarakhand,Nainital,nainital,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttarakhand,uttarakhand,Pauri Garhwal,pauri_garhwal,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttarakhand,uttarakhand,Pithoragarh,pithoragarh,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttarakhand,uttarakhand,Rudra Prayag,rudra_prayag,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttarakhand,uttarakhand,Tehri Garhwal,tehri_garhwal,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttarakhand,uttarakhand,Udhamsingh Nagar,udhamsingh_nagar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+Uttarakhand,uttarakhand,Uttarkashi,uttarkashi,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+West Bengal,west_bengal,Alipurduar,alipurduar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+West Bengal,west_bengal,Asansol-Durgapur PC,asansol_durgapur_pc,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+West Bengal,west_bengal,Bangaon,bangaon,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+West Bengal,west_bengal,Bankura,bankura,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+West Bengal,west_bengal,Barasat,barasat,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+West Bengal,west_bengal,Barrackpur PC,barrackpur_pc,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+West Bengal,west_bengal,Baruipur Police,baruipur_police,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+West Bengal,west_bengal,Basirhat,basirhat,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+West Bengal,west_bengal,Bidhannagar PC,bidhannagar_pc,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+West Bengal,west_bengal,Birbhum,birbhum,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+West Bengal,west_bengal,Chandannagar PC,chandannagar_pc,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+West Bengal,west_bengal,Coochbehar,coochbehar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+West Bengal,west_bengal,Dakshin Dinajpur,dakshin_dinajpur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+West Bengal,west_bengal,Darjeeling,darjeeling,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+West Bengal,west_bengal,Diamond Harbour Police,diamond_harbour_police,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+West Bengal,west_bengal,Hooghly Rural Police,hooghly_rural_police,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+West Bengal,west_bengal,Howrah GRP,howrah_grp,railway_police,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+West Bengal,west_bengal,Howrah PC,howrah_pc,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+West Bengal,west_bengal,Howrah Rural,howrah_rural,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+West Bengal,west_bengal,Islampur,islampur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+West Bengal,west_bengal,Jalpaiguri,jalpaiguri,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+West Bengal,west_bengal,Jangipur Police District,jangipur_police_district,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+West Bengal,west_bengal,Jhargram,jhargram,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+West Bengal,west_bengal,Kalimpong,kalimpong,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+West Bengal,west_bengal,Kharagpur GRP,kharagpur_grp,railway_police,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+West Bengal,west_bengal,Kolkata,kolkata,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+West Bengal,west_bengal,Krishnagar,krishnagar,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+West Bengal,west_bengal,Malda,malda,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+West Bengal,west_bengal,Murshidabad Police District,murshidabad_police_district,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+West Bengal,west_bengal,Paschim Medinipur,paschim_medinipur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+West Bengal,west_bengal,Purab Medinipur,purab_medinipur,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+West Bengal,west_bengal,Purba Bardhaman,purba_bardhaman,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+West Bengal,west_bengal,Purulia,purulia,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+West Bengal,west_bengal,Raiganj,raiganj,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+West Bengal,west_bengal,Ranaghat,ranaghat,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+West Bengal,west_bengal,Sealdah GRP,sealdah_grp,railway_police,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+West Bengal,west_bengal,Siliguri GRP,siliguri_grp,railway_police,1,,,,non_geographic_unit,Exclude from district choropleth; include in state rollup checksum
+West Bengal,west_bengal,Siliguri PC,siliguri_pc,urban_rural_or_commissionerate,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
+West Bengal,west_bengal,Sundarban Police,sundarban_police,standard_district,0,,,,pending_lgd_join,Populate official LGD code from lgdirectory.gov.in
