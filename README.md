@@ -24,15 +24,29 @@ PostgreSQL is open-source and free to use while building and validating this civ
 - **Local:** Homebrew (`postgresql@16`), Postgres.app, or Docker (`postgres:16`).
 - **Cloud free tiers:** Neon (1 GB Postgres/project, scales to zero after 5 min idle) or Supabase (500 MB Postgres/project, pauses after 7 days idle).
 
-## Quickstart
+## Quickstart (PostgreSQL + dbt Core)
+Local PostgreSQL 16 (`justicelabs` database, `ncrb` schema) is installed via Homebrew (`postgresql@16`).
 ```bash
+# 1. Extract & normalize NCRB 2020 SC District Excel (+ local SQLite copy)
 python3 src/ingestion/ingest_ncrb_sc_2020.py
-python3 tests/run_slice_tests.py
+
+# 2. Load raw tables + reporting caveat metadata into PostgreSQL
+python3 src/database/load_postgres.py
+
+# 3. Seed LGD crosswalk, build staging/mart models, and run all 38 dbt tests
+cd dbt_project
+~/Library/Python/3.9/bin/dbt seed --profiles-dir .
+~/Library/Python/3.9/bin/dbt run --profiles-dir .
+~/Library/Python/3.9/bin/dbt test --profiles-dir .
 ```
 
-When running with PostgreSQL + dbt Core installed locally:
+To inspect tables and views directly:
 ```bash
-cd dbt_project
-cp profiles.yml.example profiles.yml
-dbt seed && dbt run && dbt test
+/opt/homebrew/opt/postgresql@16/bin/psql -d justicelabs -c "\dt ncrb.*" -c "\dv ncrb.*"
+```
+*(Or connect any GUI client like TablePlus, DBeaver, or VS Code PostgreSQL to `localhost:5432`, database `justicelabs`, user `jayborkar`, schema `ncrb`, empty password.)*
+
+To run the offline SQLite parity & Python unit tests:
+```bash
+python3 tests/run_slice_tests.py
 ```

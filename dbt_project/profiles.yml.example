@@ -3,10 +3,10 @@ justicelabs_postgres:
   outputs:
     dev:
       type: postgres
-      host: localhost
-      port: 5432
-      user: postgres
-      password: "{{ env_var('POSTGRES_PASSWORD', 'changeme') }}"
-      dbname: justicelabs
-      schema: ncrb
+      host: "{{ env_var('PGHOST', 'localhost') }}"
+      port: "{{ env_var('PGPORT', '5432') | as_number }}"
+      user: "{{ env_var('PGUSER', 'postgres') }}"
+      password: "{{ env_var('PGPASSWORD', '') }}"
+      dbname: "{{ env_var('PGDATABASE', 'justicelabs') }}"
+      schema: "{{ env_var('PGSCHEMA', 'ncrb') }}"
       threads: 4

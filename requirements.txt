@@ -1,9 +1,12 @@
 # Core ingestion (optional — ingest_ncrb_sc_2020.py also includes a stdlib XML fallback)
 openpyxl>=3.1.2
 
+# PostgreSQL loader
+psycopg2-binary>=2.9.9
+
 # Testing
 pytest>=8.0.0
 
-# Optional: uncomment the dbt adapter you use locally/in production
-# dbt-duckdb>=1.8.0      # zero-setup local SQL engine
-# dbt-postgres>=1.8.0    # PostgreSQL (local, Neon, or Supabase)
+# dbt Core adapters
+dbt-postgres>=1.9.0,<2.0.0
+# dbt-duckdb>=1.8.0      # optional zero-setup local SQL engine

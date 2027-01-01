@@ -15,6 +15,14 @@ clean-targets:
   - "target"
   - "dbt_packages"
 
+seeds:
+  justicelabs_ncrb:
+    lgd_district_mapping:
+      +column_types:
+        lgd_state_code: integer
+        lgd_district_code: integer
+        lgd_district_name_official: text
+
 models:
   justicelabs_ncrb:
     staging:

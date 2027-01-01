@@ -2,7 +2,10 @@ version: 2
 
 sources:
   - name: raw_ncrb
-    description: "Raw staged NCRB 2020 District-wise Crimes against SCs tables"
+    schema: "{{ env_var('PGSCHEMA', 'ncrb') }}"
+    description: >
+      Raw staged NCRB 2020 District-wise Crimes against SCs tables loaded by
+      src/database/load_postgres.py.
     tables:
       - name: raw_ncrb_sc_district_2020
         description: "One row per State/UT + police district / unit for calendar year 2020"
